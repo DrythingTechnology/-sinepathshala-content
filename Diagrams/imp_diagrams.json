@@ -1,0 +1,174 @@
+{
+  "version": "1.0",
+  "diagramLibrary": [
+    {
+      "conceptId": "phy9_force_newton2",
+      "diagramType": "force_acceleration",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "box", "id": "mass_box", "x": 0.35, "y": 0.38, "w": 0.24, "h": 0.22, "color": "blue" },
+        { "type": "arrow", "id": "force_arr", "x1": 0.12, "y1": 0.49, "x2": 0.34, "y2": 0.49, "color": "coral", "animated": true },
+        { "type": "arrow", "id": "acc_arr", "x1": 0.60, "y1": 0.49, "x2": 0.86, "y2": 0.49, "color": "teal", "animated": true },
+        { "type": "formula", "text": "F = m × a", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "बल (F) = द्रव्यमान (m) × त्वरण (a) · Class 9 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy9_gravitation_law",
+      "diagramType": "gravity_attraction",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "circle", "id": "m1", "x": 0.28, "y": 0.45, "r": 0.11, "color": "purple", "animated": true },
+        { "type": "circle", "id": "m2", "x": 0.72, "y": 0.45, "r": 0.14, "color": "teal", "animated": true },
+        { "type": "ruler", "x1": 0.28, "y1": 0.62, "x2": 0.72, "y2": 0.62, "color": "amber" },
+        { "type": "formula", "text": "F = G · (m₁·m₂) / r²", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "गुरुत्वाकर्षण बल द्रव्यमान के गुणनफल के समानुपाती व दूरी के वर्ग के व्युत्क्रमानुपाती · Class 9", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem9_atom_bohr_model",
+      "diagramType": "atomic_orbit",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "circle", "id": "nucleus", "x": 0.5, "y": 0.45, "r": 0.08, "color": "coral", "animated": true },
+        { "type": "orbit", "id": "shell_1", "x": 0.5, "y": 0.45, "r": 0.22, "color": "teal", "speed": 1.2 },
+        { "type": "orbit", "id": "shell_2", "x": 0.5, "y": 0.45, "r": 0.34, "color": "blue", "speed": 2.0, "phaseOffset": 1.5 },
+        { "type": "formula", "text": "Max Electrons in Shell = 2n²", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "परमाणु नाभिक के चारों ओर निश्चित कक्षाओं (K, L, M) में इलेक्ट्रॉन घूमते हैं · Class 9 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy10_ohms_law",
+      "diagramType": "current_flow",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "flow", "id": "circuit_flow", "x": 0.18, "y": 0.42, "w": 0.64, "h": 0.14, "color": "amber", "animated": true },
+        { "type": "arrow", "x1": 0.20, "y1": 0.32, "x2": 0.80, "y2": 0.32, "color": "blue", "animated": true },
+        { "type": "formula", "text": "V = I × R   |   I = V / R", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "नियत ताप पर विभवांतर (V) धारा (I) के समानुपाती होता है · Class 10 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy10_lens_power",
+      "diagramType": "optics_ray",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "line", "x1": 0.12, "y1": 0.46, "x2": 0.88, "y2": 0.46, "color": "blue" },
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.16, "color": "cyan", "strokeOnly": true },
+        { "type": "arrow", "x1": 0.15, "y1": 0.34, "x2": 0.82, "y2": 0.52, "color": "coral", "animated": true },
+        { "type": "formula", "text": "1/f = 1/v - 1/u   |   P = 100 / f(cm)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "लेंस सूत्र व लेंस की क्षमता (Dioptre) · Class 10 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio10_photosynthesis",
+      "diagramType": "cellular_energy",
+      "bgTint": "green",
+      "shapes": [
+        { "type": "circle", "x": 0.32, "y": 0.45, "r": 0.13, "color": "green", "animated": true },
+        { "type": "circle", "x": 0.68, "y": 0.45, "r": 0.11, "color": "teal" },
+        { "type": "arrow", "x1": 0.45, "y1": 0.45, "x2": 0.57, "y2": 0.45, "color": "amber", "animated": true },
+        { "type": "formula", "text": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂", "color": "green", "size": "large" }
+      ],
+      "labels": [
+        { "text": "सूर्य के प्रकाश व क्लोरोफिल की उपस्थिति में ग्लूकोज व ऑक्सीजन निर्माण · Class 10 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_projectile_motion",
+      "diagramType": "motion_trajectory",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "orbit", "x": 0.5, "y": 0.52, "r": 0.28, "color": "purple", "speed": 1.8 },
+        { "type": "arrow", "x1": 0.22, "y1": 0.52, "x2": 0.45, "y2": 0.24, "color": "coral", "animated": true },
+        { "type": "formula", "text": "R = (u² sin 2θ) / g   |   H = (u² sin²θ) / 2g", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "प्रक्षेप्य गति: परास (R) व अधिकतम ऊँचाई (H) · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem11_ideal_gas_law",
+      "diagramType": "kinetic_particles",
+      "bgTint": "coral",
+      "shapes": [
+        { "type": "box", "x": 0.25, "y": 0.28, "w": 0.5, "h": 0.36, "color": "coral" },
+        { "type": "circle", "x": 0.38, "y": 0.42, "r": 0.05, "color": "amber", "animated": true },
+        { "type": "circle", "x": 0.60, "y": 0.50, "r": 0.05, "color": "blue", "animated": true },
+        { "type": "formula", "text": "PV = nRT", "color": "coral", "size": "large" }
+      ],
+      "labels": [
+        { "text": "आदर्श गैस समीकरण: दाब (P), आयतन (V), मोल (n), ताप (T) · Class 11 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_gauss_law",
+      "diagramType": "electric_flux",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "fieldLine", "angle": 0, "color": "blue", "animated": true },
+        { "type": "fieldLine", "angle": 60, "color": "blue", "animated": true },
+        { "type": "fieldLine", "angle": 120, "color": "blue", "animated": true },
+        { "type": "fieldLine", "angle": 180, "color": "blue", "animated": true },
+        { "type": "fieldLine", "angle": 240, "color": "blue", "animated": true },
+        { "type": "fieldLine", "angle": 300, "color": "blue", "animated": true },
+        { "type": "circle", "x": 0.5, "y": 0.47, "r": 0.14, "color": "coral", "strokeOnly": true },
+        { "type": "formula", "text": "Φ = ∮ E · dA = q_enc / ε₀", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "गॉस का नियम: बंद पृष्ठ से कुल विद्युत फ्लक्स परिबद्ध आवेश / ε₀ · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_faraday_emi",
+      "diagramType": "induction_field",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.20, "color": "teal", "strokeOnly": true, "animated": true },
+        { "type": "flow", "x": 0.25, "y": 0.40, "w": 0.50, "h": 0.12, "color": "purple", "animated": true },
+        { "type": "formula", "text": "e = -N · (dΦ_B / dt)", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "फैराडे का विद्युत चुंबकीय प्रेरण नियम व लेन्ज का नियम · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem12_nernst_equation",
+      "diagramType": "electrochem_potential",
+      "bgTint": "pink",
+      "shapes": [
+        { "type": "box", "x": 0.22, "y": 0.30, "w": 0.22, "h": 0.32, "color": "pink" },
+        { "type": "box", "x": 0.56, "y": 0.30, "w": 0.22, "h": 0.32, "color": "blue" },
+        { "type": "arrow", "x1": 0.44, "y1": 0.46, "x2": 0.56, "y2": 0.46, "color": "teal", "animated": true },
+        { "type": "formula", "text": "E_cell = E°_cell - (0.059/n) log₁₀ Q", "color": "pink", "size": "large" }
+      ],
+      "labels": [
+        { "text": "नर्नस्ट समीकरण: सांद्रता व ताप पर इलेक्ट्रोड विभव · Class 12 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio12_dna_replication",
+      "diagramType": "molecular_helix",
+      "bgTint": "green",
+      "shapes": [
+        { "type": "orbit", "x": 0.5, "y": 0.46, "r": 0.24, "color": "green", "speed": 1.6 },
+        { "type": "circle", "x": 0.36, "y": 0.46, "r": 0.06, "color": "coral", "animated": true },
+        { "type": "circle", "x": 0.64, "y": 0.46, "r": 0.06, "color": "blue", "animated": true },
+        { "type": "formula", "text": "5' → 3' Semi-Conservative Replication", "color": "green", "size": "large" }
+      ],
+      "labels": [
+        { "text": "DNA प्रतिकृति (अर्ध-संरक्षी विधि) · Class 12 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    }
+  ]
+}
