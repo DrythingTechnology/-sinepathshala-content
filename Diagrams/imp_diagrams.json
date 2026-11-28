@@ -62,7 +62,7 @@
       "bgTint": "blue",
       "shapes": [
         { "type": "line", "x1": 0.12, "y1": 0.46, "x2": 0.88, "y2": 0.46, "color": "blue" },
-        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.16, "color": "cyan", "strokeOnly": true },
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.16, "color": "blue", "strokeOnly": true },
         { "type": "arrow", "x1": 0.15, "y1": 0.34, "x2": 0.82, "y2": 0.52, "color": "coral", "animated": true },
         { "type": "formula", "text": "1/f = 1/v - 1/u   |   P = 100 / f(cm)", "color": "blue", "size": "large" }
       ],
@@ -168,6 +168,1960 @@
       ],
       "labels": [
         { "text": "DNA प्रतिकृति (अर्ध-संरक्षी विधि) · Class 12 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy9_thrust_pressure",
+      "diagramType": "pressure_thrust_area",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "box", "x": 0.34, "y": 0.34, "w": 0.32, "h": 0.24, "color": "blue" },
+        { "type": "arrow", "x1": 0.5, "y1": 0.16, "x2": 0.5, "y2": 0.33, "color": "coral", "animated": true },
+        { "type": "formula", "text": "P = Thrust / Area = F / A", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "दाब (P) = प्रणोद / क्षेत्रफल (Pa) · Class 9 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy9_buoyant_force_archimedes",
+      "diagramType": "buoyancy_fluid",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "box", "x": 0.20, "y": 0.42, "w": 0.60, "h": 0.22, "color": "teal" },
+        { "type": "circle", "x": 0.5, "y": 0.48, "r": 0.08, "color": "amber", "animated": true },
+        { "type": "arrow", "x1": 0.5, "y1": 0.40, "x2": 0.5, "y2": 0.20, "color": "blue", "animated": true },
+        { "type": "formula", "text": "F_b = ρ_fluid · V_sub · g", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "उत्प्लावन बल व आर्किमिडीज सिद्धांत · Class 9 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy9_equations_of_motion_1",
+      "diagramType": "kinematics_v_ut_at",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "arrow", "x1": 0.16, "y1": 0.46, "x2": 0.84, "y2": 0.46, "color": "purple", "animated": true },
+        { "type": "formula", "text": "v = u + a·t", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "गति का प्रथम समीकरण (वेग-समय संबंध) · Class 9 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy9_equations_of_motion_2",
+      "diagramType": "kinematics_s_ut_half_at2",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "ruler", "x1": 0.16, "y1": 0.48, "x2": 0.84, "y2": 0.48, "color": "amber" },
+        { "type": "formula", "text": "s = u·t + ½·a·t²", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "गति का द्वितीय समीकरण (स्थिति-समय संबंध) · Class 9 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy9_equations_of_motion_3",
+      "diagramType": "kinematics_v2_u2_2as",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "flow", "x": 0.20, "y": 0.42, "w": 0.60, "h": 0.12, "color": "blue", "animated": true },
+        { "type": "formula", "text": "v² - u² = 2·a·s", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "गति का तृतीय समीकरण (वेग-स्थिति संबंध) · Class 9 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy9_momentum_p_mv",
+      "diagramType": "linear_momentum",
+      "bgTint": "coral",
+      "shapes": [
+        { "type": "box", "x": 0.36, "y": 0.36, "w": 0.22, "h": 0.18, "color": "coral" },
+        { "type": "arrow", "x1": 0.58, "y1": 0.45, "x2": 0.86, "y2": 0.45, "color": "teal", "animated": true },
+        { "type": "formula", "text": "p = m · v   (kg·m/s)", "color": "coral", "size": "large" }
+      ],
+      "labels": [
+        { "text": "रेखीय संवेग = द्रव्यमान × वेग · Class 9 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy9_kilowatt_hour_kwh",
+      "diagramType": "commercial_energy_unit",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "box", "x": 0.26, "y": 0.34, "w": 0.48, "h": 0.22, "color": "teal" },
+        { "type": "formula", "text": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "विद्युत ऊर्जा का व्यावसायिक मात्रक (1 यूनिट = 1 kWh) · Class 9 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem9_kelvin_celsius",
+      "diagramType": "temp_conversion_kc",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "ruler", "x1": 0.18, "y1": 0.46, "x2": 0.82, "y2": 0.46, "color": "blue" },
+        { "type": "formula", "text": "T(K) = t(°C) + 273.15", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "केल्विन व सेल्सियस ताप रूपांतरण · Class 9 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy9_free_fall_g",
+      "diagramType": "gravity_free_fall",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.24, "r": 0.07, "color": "blue", "animated": true },
+        { "type": "arrow", "x1": 0.5, "y1": 0.32, "x2": 0.5, "y2": 0.62, "color": "coral", "animated": true },
+        { "type": "formula", "text": "g ≈ 9.8 m/s²   |   v² = 2gh", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "मुक्त पतन (Free Fall) में गुरुत्वीय त्वरण · Class 9 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy9_weight_w_mg",
+      "diagramType": "weight_mass_g",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "box", "x": 0.38, "y": 0.32, "w": 0.24, "h": 0.18, "color": "purple" },
+        { "type": "arrow", "x1": 0.5, "y1": 0.50, "x2": 0.5, "y2": 0.66, "color": "coral", "animated": true },
+        { "type": "formula", "text": "W = m · g   (Unit: Newton)", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "भार (W = m × g) स्थान के साथ बदलता है · Class 9 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem9_law_constant_proportions",
+      "diagramType": "definite_proportions",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "circle", "x": 0.36, "y": 0.46, "r": 0.09, "color": "teal", "animated": true },
+        { "type": "circle", "x": 0.64, "y": 0.46, "r": 0.09, "color": "blue", "animated": true },
+        { "type": "formula", "text": "H₂O Mass Ratio (H:O) = 1 : 8 Always", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "स्थिर अनुपात का नियम · Class 9 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem9_formula_unit_mass",
+      "diagramType": "ionic_formula_mass",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "box", "x": 0.28, "y": 0.34, "w": 0.44, "h": 0.22, "color": "amber" },
+        { "type": "formula", "text": "Formula Unit Mass = Sum of Atomic Masses", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "सूत्र इकाई द्रव्यमान गणना · Class 9 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_orbital_velocity",
+      "diagramType": "satellite_orbit",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.10, "color": "blue" },
+        { "type": "orbit", "x": 0.5, "y": 0.46, "r": 0.25, "color": "purple", "speed": 1.5 },
+        { "type": "formula", "text": "v_o = √(GM / (R + h))", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "कक्षीय वेग (Orbital Velocity) · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_kepler_3rd_law",
+      "diagramType": "kepler_period",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "orbit", "x": 0.5, "y": 0.46, "r": 0.24, "color": "amber", "speed": 1.7 },
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.07, "color": "coral", "animated": true },
+        { "type": "formula", "text": "T² ∝ r³   (T₁² / T₂² = r₁³ / r₂³)", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "केप्लर का तृतीय नियम (आवर्तकाल नियम) · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_bulk_modulus",
+      "diagramType": "bulk_compress",
+      "bgTint": "coral",
+      "shapes": [
+        { "type": "box", "x": 0.34, "y": 0.34, "w": 0.32, "h": 0.24, "color": "coral" },
+        { "type": "formula", "text": "B = -ΔP / (ΔV / V)", "color": "coral", "size": "large" }
+      ],
+      "labels": [
+        { "text": "आयतन प्रत्यास्थता गुणांक (Bulk Modulus) · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_stokes_law",
+      "diagramType": "viscous_drag",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.44, "r": 0.10, "color": "blue", "animated": true },
+        { "type": "arrow", "x1": 0.5, "y1": 0.20, "x2": 0.5, "y2": 0.34, "color": "teal", "animated": true },
+        { "type": "formula", "text": "F_v = 6 · π · η · r · v", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "स्टोक्स का नियम (श्यान बल) · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_carnot_efficiency",
+      "diagramType": "carnot_engine",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "box", "x": 0.28, "y": 0.36, "w": 0.44, "h": 0.20, "color": "teal" },
+        { "type": "formula", "text": "η = 1 - (T_2 / T_1)", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "कार्नो इंजन की दक्षता (Efficiency) · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_rms_gas_speed",
+      "diagramType": "rms_velocity",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "box", "x": 0.26, "y": 0.32, "w": 0.48, "h": 0.26, "color": "purple" },
+        { "type": "circle", "x": 0.42, "y": 0.45, "r": 0.04, "color": "amber", "animated": true },
+        { "type": "circle", "x": 0.58, "y": 0.45, "r": 0.04, "color": "teal", "animated": true },
+        { "type": "formula", "text": "v_rms = √(3RT / M)", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "वर्ग माध्य मूल चाल (v_rms) · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem11_boyles_law",
+      "diagramType": "boyle_pv",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "box", "x": 0.24, "y": 0.34, "w": 0.52, "h": 0.22, "color": "blue" },
+        { "type": "formula", "text": "P₁V₁ = P₂V₂  (Constant T, n)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "बॉयल का नियम (स्थिर ताप पर) · Class 11 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem11_charles_law",
+      "diagramType": "charles_vt",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "box", "x": 0.26, "y": 0.34, "w": 0.48, "h": 0.22, "color": "amber" },
+        { "type": "formula", "text": "V₁ / T₁ = V₂ / T₂  (Constant P, n)", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "चार्ल्स का नियम (स्थिर दाब पर) · Class 11 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem11_enthalpy_delta_h",
+      "diagramType": "enthalpy_change",
+      "bgTint": "coral",
+      "shapes": [
+        { "type": "flow", "x": 0.20, "y": 0.42, "w": 0.60, "h": 0.12, "color": "coral", "animated": true },
+        { "type": "formula", "text": "ΔH = ΔU + P·ΔV", "color": "coral", "size": "large" }
+      ],
+      "labels": [
+        { "text": "एन्थैल्पी परिवर्तन (ΔH) सूत्र · Class 11 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem11_gibbs_free_energy",
+      "diagramType": "gibbs_spontaneity",
+      "bgTint": "green",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.12, "color": "green", "animated": true },
+        { "type": "formula", "text": "ΔG = ΔH - T·ΔS  (ΔG < 0 Spontaneous)", "color": "green", "size": "large" }
+      ],
+      "labels": [
+        { "text": "गिब्स मुक्त ऊर्जा समीकरण · Class 11 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_dipole_moment",
+      "diagramType": "electric_dipole",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "circle", "x": 0.32, "y": 0.46, "r": 0.07, "color": "coral" },
+        { "type": "circle", "x": 0.68, "y": 0.46, "r": 0.07, "color": "blue" },
+        { "type": "arrow", "x1": 0.39, "y1": 0.46, "x2": 0.61, "y2": 0.46, "color": "purple", "animated": true },
+        { "type": "formula", "text": "p = q · 2a", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "विद्युत द्विध्रुव आघूर्ण (p) · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_equipotential_relation",
+      "diagramType": "field_potential_grad",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "line", "x1": 0.25, "y1": 0.34, "x2": 0.25, "y2": 0.62, "color": "blue" },
+        { "type": "line", "x1": 0.50, "y1": 0.34, "x2": 0.50, "y2": 0.62, "color": "teal" },
+        { "type": "line", "x1": 0.75, "y1": 0.34, "x2": 0.75, "y2": 0.62, "color": "purple" },
+        { "type": "formula", "text": "E = -dV / dr", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "विद्युत क्षेत्र व विभव प्रवणता संबंध · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_dielectric_capacitance",
+      "diagramType": "dielectric_cap",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "box", "x": 0.32, "y": 0.32, "w": 0.36, "h": 0.26, "color": "teal" },
+        { "type": "formula", "text": "C_med = K · C_0", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "परावैद्युत माध्यम में धारिता · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_wheatstone_bridge",
+      "diagramType": "wheatstone_bal",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "box", "x": 0.32, "y": 0.32, "w": 0.36, "h": 0.26, "color": "amber" },
+        { "type": "formula", "text": "P / Q = R / S", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "व्हीटस्टोन सेतु संतुलन शर्त · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_solenoid_field",
+      "diagramType": "solenoid_b",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "flow", "x": 0.20, "y": 0.40, "w": 0.60, "h": 0.14, "color": "blue", "animated": true },
+        { "type": "arrow", "x1": 0.22, "y1": 0.47, "x2": 0.78, "y2": 0.47, "color": "coral", "animated": true },
+        { "type": "formula", "text": "B = μ₀ · n · I", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "परिनालिका के भीतर चुंबकीय क्षेत्र · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_self_inductance",
+      "diagramType": "inductor_emf",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "orbit", "x": 0.5, "y": 0.46, "r": 0.20, "color": "purple", "speed": 1.6 },
+        { "type": "formula", "text": "ε = -L · (dI / dt)   |   U = ½LI²", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "स्वप्रेरण व प्रेरक में संचित ऊर्जा · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_transformer_ratio",
+      "diagramType": "transformer_ac",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "box", "x": 0.24, "y": 0.34, "w": 0.18, "h": 0.24, "color": "blue" },
+        { "type": "box", "x": 0.58, "y": 0.34, "w": 0.18, "h": 0.24, "color": "teal" },
+        { "type": "formula", "text": "V_s / V_p = N_s / N_p = I_p / I_s", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "ट्रांसफॉर्मर परिणमन अनुपात · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_resonance_freq",
+      "diagramType": "lc_resonance",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "orbit", "x": 0.5, "y": 0.46, "r": 0.22, "color": "amber", "speed": 1.8 },
+        { "type": "formula", "text": "f_0 = 1 / (2π √(LC))", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "अनुनादी आवृत्ति (Resonant Frequency) · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_brewster_angle",
+      "diagramType": "polarization_brewster",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "line", "x1": 0.15, "y1": 0.48, "x2": 0.85, "y2": 0.48, "color": "blue" },
+        { "type": "arrow", "x1": 0.25, "y1": 0.24, "x2": 0.50, "y2": 0.48, "color": "teal", "animated": true },
+        { "type": "formula", "text": "n = tan(i_p)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "ब्रूस्टर का नियम (ध्रुवण कोण) · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_malus_law",
+      "diagramType": "polarizer_intensity",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "flow", "x": 0.20, "y": 0.42, "w": 0.60, "h": 0.12, "color": "purple", "animated": true },
+        { "type": "formula", "text": "I = I_0 · cos²θ", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "मैलस का नियम (ध्रुवित प्रकाश तीव्रता) · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_radioactive_decay",
+      "diagramType": "nuclear_decay",
+      "bgTint": "coral",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.13, "color": "coral", "animated": true },
+        { "type": "formula", "text": "N(t) = N_0 · e^(-λt)   |   T_1/2 = 0.693 / λ", "color": "coral", "size": "large" }
+      ],
+      "labels": [
+        { "text": "रेडियोएक्टिव क्षय नियम · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_semiconductor_diode_k",
+      "diagramType": "pn_junction_current",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "box", "x": 0.22, "y": 0.36, "w": 0.26, "h": 0.20, "color": "coral" },
+        { "type": "box", "x": 0.52, "y": 0.36, "w": 0.26, "h": 0.20, "color": "blue" },
+        { "type": "arrow", "x1": 0.26, "y1": 0.46, "x2": 0.74, "y2": 0.46, "color": "teal", "animated": true },
+        { "type": "formula", "text": "n_i² = n_e · n_h", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "अर्धचालक द्रव्यमान क्रिया नियम · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem12_arrhenius_eq",
+      "diagramType": "reaction_rate_temp",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "flow", "x": 0.20, "y": 0.42, "w": 0.60, "h": 0.12, "color": "amber", "animated": true },
+        { "type": "formula", "text": "k = A · e^(-E_a / RT)", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "आरहीनियस समीकरण (सक्रियण ऊर्जा E_a) · Class 12 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem12_raoult_law",
+      "diagramType": "vapor_pressure_law",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "box", "x": 0.26, "y": 0.34, "w": 0.48, "h": 0.24, "color": "blue" },
+        { "type": "formula", "text": "p_A = x_A · p°_A", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "राउल्ट का नियम (वाष्प दाब) · Class 12 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem12_henry_law",
+      "diagramType": "gas_solubility_p",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "box", "x": 0.28, "y": 0.34, "w": 0.44, "h": 0.24, "color": "teal" },
+        { "type": "arrow", "x1": 0.5, "y1": 0.20, "x2": 0.5, "y2": 0.34, "color": "blue", "animated": true },
+        { "type": "formula", "text": "p = K_H · x", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "हेनरी का नियम (गैस की विलेयता) · Class 12 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem12_conductivity_molar",
+      "diagramType": "molar_conductivity",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "flow", "x": 0.20, "y": 0.42, "w": 0.60, "h": 0.12, "color": "purple", "animated": true },
+        { "type": "formula", "text": "Λ_m = (κ × 1000) / M", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "मोलर चालकता (Λ_m) सूत्र · Class 12 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio12_chargaff_rule",
+      "diagramType": "dna_base_pairing",
+      "bgTint": "green",
+      "shapes": [
+        { "type": "circle", "x": 0.34, "y": 0.46, "r": 0.08, "color": "green", "animated": true },
+        { "type": "circle", "x": 0.66, "y": 0.46, "r": 0.08, "color": "blue", "animated": true },
+        { "type": "formula", "text": "[A] = [T]   and   [G] = [C]", "color": "green", "size": "large" }
+      ],
+      "labels": [
+        { "text": "चारगाफ का नियम (DNA क्षार युग्मन) · Class 12 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio12_npp_ecosystem",
+      "diagramType": "ecology_productivity",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "flow", "x": 0.20, "y": 0.42, "w": 0.60, "h": 0.12, "color": "teal", "animated": true },
+        { "type": "formula", "text": "NPP = GPP - R", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "शुद्ध प्राथमिक उत्पादकता (NPP) · Class 12 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy9_frequency_hz_1_t",
+      "diagramType": "wave_freq_period",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "orbit", "x": 0.5, "y": 0.46, "r": 0.22, "color": "blue", "speed": 1.6 },
+        { "type": "formula", "text": "ν = 1 / T   (Unit: Hertz, Hz)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "आवृत्ति (ν) व आवर्तकाल (T) का व्युत्क्रम संबंध · Class 9 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy9_pressure_liquid_hpg",
+      "diagramType": "liquid_depth_pressure",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "box", "x": 0.24, "y": 0.34, "w": 0.52, "h": 0.24, "color": "teal" },
+        { "type": "ruler", "x1": 0.16, "y1": 0.34, "x2": 0.16, "y2": 0.58, "color": "amber" },
+        { "type": "formula", "text": "P = h · ρ · g", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "द्रव के भीतर गहराई (h) पर दाब सूत्र · Class 9 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem9_evaporation_cooling",
+      "diagramType": "surface_evaporation",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "box", "x": 0.24, "y": 0.40, "w": 0.52, "h": 0.18, "color": "purple" },
+        { "type": "arrow", "x1": 0.5, "y1": 0.40, "x2": 0.5, "y2": 0.20, "color": "teal", "animated": true },
+        { "type": "formula", "text": "Evaporation Causes Cooling Effect", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "वाष्पीकरण से शीतलता (ऊर्जा अवशोषण) · Class 9 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem9_dalton_atomic_theory",
+      "diagramType": "indivisible_atom_unit",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.11, "color": "amber", "animated": true },
+        { "type": "formula", "text": "Atom = Smallest Unit Taking Part in Reaction", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "डाल्टन का परमाणु सिद्धांत मुख्य बिंदु · Class 9 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio9_meristematic_growth",
+      "diagramType": "plant_apical_growth",
+      "bgTint": "green",
+      "shapes": [
+        { "type": "arrow", "x1": 0.5, "y1": 0.62, "x2": 0.5, "y2": 0.24, "color": "green", "animated": true },
+        { "type": "formula", "text": "Meristematic Tissue → Active Cell Division", "color": "green", "size": "large" }
+      ],
+      "labels": [
+        { "text": "विभाज्योतक ऊतक: पादप वृद्धि क्षेत्र · Class 9 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy10_concave_mirror_focus",
+      "diagramType": "converging_mirror_f",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "line", "x1": 0.14, "y1": 0.46, "x2": 0.86, "y2": 0.46, "color": "blue" },
+        { "type": "arrow", "x1": 0.18, "y1": 0.32, "x2": 0.65, "y2": 0.46, "color": "coral", "animated": true },
+        { "type": "formula", "text": "f = R / 2  (Concave Mirror: f is Negative)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "अवतल दर्पण की फोकस दूरी व वक्रता त्रिज्या · Class 10 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy10_ammeter_voltmeter_conn",
+      "diagramType": "meter_series_parallel",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "flow", "x": 0.20, "y": 0.42, "w": 0.60, "h": 0.12, "color": "teal", "animated": true },
+        { "type": "formula", "text": "Ammeter = Series (Low R) | Voltmeter = Parallel (High R)", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "अमीटर व वोल्टमीटर संयोजन नियम · Class 10 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem10_oxidation_reduction_redox",
+      "diagramType": "redox_electron_transfer",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "circle", "x": 0.34, "y": 0.46, "r": 0.09, "color": "coral", "animated": true },
+        { "type": "circle", "x": 0.66, "y": 0.46, "r": 0.09, "color": "blue", "animated": true },
+        { "type": "formula", "text": "Oxidation (Gain O / Loss e⁻) + Reduction", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "उपचयन व अपचयन (रेडॉक्स अभिक्रिया) · Class 10 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem10_covalent_sharing_e",
+      "diagramType": "shared_electron_pair",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "circle", "x": 0.42, "y": 0.46, "r": 0.12, "color": "amber", "strokeOnly": true },
+        { "type": "circle", "x": 0.58, "y": 0.46, "r": 0.12, "color": "teal", "strokeOnly": true },
+        { "type": "formula", "text": "Covalent Bond = Mutual Sharing of Electrons", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "सहसंयोजी आबंध: इलेक्ट्रॉन साझेदारी · Class 10 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio10_transpiration_stomata_loss",
+      "diagramType": "leaf_stomata_vapour",
+      "bgTint": "green",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.12, "color": "green", "animated": true },
+        { "type": "arrow", "x1": 0.5, "y1": 0.34, "x2": 0.5, "y2": 0.18, "color": "teal", "animated": true },
+        { "type": "formula", "text": "Transpiration = Water Loss as Vapour via Stomata", "color": "green", "size": "large" }
+      ],
+      "labels": [
+        { "text": "वाष्पोत्सर्जन व रंध्र (Stomata) कार्य · Class 10 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_banked_road_max_v",
+      "diagramType": "banking_curve_vmax",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "line", "x1": 0.22, "y1": 0.56, "x2": 0.78, "y2": 0.36, "color": "blue" },
+        { "type": "formula", "text": "v_max = √(R·g · (μ_s + tanθ) / (1 - μ_s·tanθ))", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "बैंकड सड़क पर सुरक्षित अधिकतम चाल · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_rolling_ke_total",
+      "diagramType": "rolling_trans_rot_ke",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.14, "color": "purple", "strokeOnly": true, "animated": true },
+        { "type": "formula", "text": "KE_roll = ½·M·v_cm² + ½·I_cm·ω²", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "लोटनिक गति (Rolling) की कुल गतिज ऊर्जा · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_adiabatic_pv_gamma",
+      "diagramType": "adiabatic_process_eq",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "box", "x": 0.26, "y": 0.34, "w": 0.48, "h": 0.22, "color": "teal" },
+        { "type": "formula", "text": "P · V^γ = Constant   (ΔQ = 0)", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "रुद्धोष्म प्रक्रम (Adiabatic Process) समीकरण · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem11_avogadro_law_vt",
+      "diagramType": "avogadro_v_n_law",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "box", "x": 0.26, "y": 0.34, "w": 0.48, "h": 0.22, "color": "amber" },
+        { "type": "formula", "text": "V ∝ n   ⇒   V₁ / n₁ = V₂ / n₂  (at T, P)", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "आवोगाद्रो नियम (समान T व P पर V ∝ n) · Class 11 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_gaussian_sphere_e",
+      "diagramType": "spherical_shell_e_out",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.14, "color": "blue", "strokeOnly": true },
+        { "type": "orbit", "x": 0.5, "y": 0.46, "r": 0.24, "color": "teal", "speed": 1.4 },
+        { "type": "formula", "text": "E_outside = (1 / 4πε₀) · (q / r²)   (r ≥ R)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "गोलीय कोश के बाहर विद्युत क्षेत्र · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_em_wave_energy_split",
+      "diagramType": "emw_e_b_energy_half",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "circle", "x": 0.36, "y": 0.46, "r": 0.09, "color": "blue", "animated": true },
+        { "type": "circle", "x": 0.64, "y": 0.46, "r": 0.09, "color": "purple", "animated": true },
+        { "type": "formula", "text": "Average Energy: 50% Electric + 50% Magnetic", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "विद्युत चुंबकीय तरंग में ऊर्जा का समान विभाजन · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem12_rate_law_order_n",
+      "diagramType": "rate_law_exponent",
+      "bgTint": "coral",
+      "shapes": [
+        { "type": "flow", "x": 0.20, "y": 0.42, "w": 0.60, "h": 0.12, "color": "coral", "animated": true },
+        { "type": "formula", "text": "Rate = k · [A]^x · [B]^y   (Order = x + y)", "color": "coral", "size": "large" }
+      ],
+      "labels": [
+        { "text": "वेग नियम व अभिक्रिया की कोटि (Order) · Class 12 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio12_human_genome_size",
+      "diagramType": "hgp_base_pairs",
+      "bgTint": "green",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.12, "color": "green", "animated": true },
+        { "type": "formula", "text": "Human Haploid DNA ≈ 3.1647 × 10⁹ bp", "color": "green", "size": "large" }
+      ],
+      "labels": [
+        { "text": "मानव जीनोम परियोजना (क्षार युग्म संख्या) · Class 12 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy9_echo_minimum_dist",
+      "diagramType": "echo_17_2m",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "arrow", "x1": 0.18, "y1": 0.42, "x2": 0.80, "y2": 0.42, "color": "blue", "animated": true },
+        { "type": "arrow", "x1": 0.80, "y1": 0.52, "x2": 0.18, "y2": 0.52, "color": "teal", "animated": true },
+        { "type": "formula", "text": "Min Echo Distance = 17.2 m (at 22°C)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "प्रतिध्वनि सुनने के लिए न्यूनतम दूरी 17.2 मीटर · Class 9 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy9_average_velocity_u_v",
+      "diagramType": "uniform_accel_vavg",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "arrow", "x1": 0.18, "y1": 0.46, "x2": 0.82, "y2": 0.46, "color": "purple", "animated": true },
+        { "type": "formula", "text": "v_avg = (u + v) / 2  (Uniform Acceleration)", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "एकसमान त्वरण में औसत वेग सूत्र · Class 9 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem9_latent_heat_fusion",
+      "diagramType": "solid_liquid_latent",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "box", "x": 0.24, "y": 0.34, "w": 0.20, "h": 0.22, "color": "blue" },
+        { "type": "arrow", "x1": 0.45, "y1": 0.45, "x2": 0.55, "y2": 0.45, "color": "amber", "animated": true },
+        { "type": "box", "x": 0.56, "y": 0.34, "w": 0.20, "h": 0.22, "color": "teal" },
+        { "type": "formula", "text": "Q = m · L_f   (Ice L_f ≈ 3.34 × 10⁵ J/kg)", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "संगलन की गुप्त ऊष्मा (Latent Heat of Fusion) · Class 9 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem9_sublimation_phase",
+      "diagramType": "solid_to_gas_direct",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "box", "x": 0.22, "y": 0.36, "w": 0.20, "h": 0.20, "color": "amber" },
+        { "type": "arrow", "x1": 0.43, "y1": 0.46, "x2": 0.57, "y2": 0.46, "color": "coral", "animated": true },
+        { "type": "circle", "x": 0.68, "y": 0.46, "r": 0.09, "color": "purple", "animated": true },
+        { "type": "formula", "text": "Solid ⇌ Gas (Without Liquid State)", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "ऊर्ध्वपातन (Sublimation): ठोस से सीधे गैस · Class 9 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio9_vacuole_cell_sap",
+      "diagramType": "plant_central_vacuole",
+      "bgTint": "green",
+      "shapes": [
+        { "type": "box", "x": 0.28, "y": 0.30, "w": 0.44, "h": 0.30, "color": "green" },
+        { "type": "formula", "text": "Vacuole → Turgidity, Rigidity & Cell Sap Storage", "color": "green", "size": "large" }
+      ],
+      "labels": [
+        { "text": "रसधानी (Vacuole): पादप कोशिका को स्फीति व कठोरता · Class 9 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy10_convex_lens_magnify",
+      "diagramType": "convex_lens_image",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "line", "x1": 0.14, "y1": 0.46, "x2": 0.86, "y2": 0.46, "color": "blue" },
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.15, "color": "teal", "strokeOnly": true },
+        { "type": "formula", "text": "m = +v / u   (Real: m < 0, Virtual: m > 0)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "उत्तल लेंस आवर्धन व प्रतिबिंब प्रकृति · Class 10 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy10_ac_frequency_india",
+      "diagramType": "domestic_ac_50hz",
+      "bgTint": "coral",
+      "shapes": [
+        { "type": "orbit", "x": 0.5, "y": 0.46, "r": 0.20, "color": "coral", "speed": 1.8 },
+        { "type": "formula", "text": "India AC Supply: 220 V, 50 Hz (100 Reversals/s)", "color": "coral", "size": "large" }
+      ],
+      "labels": [
+        { "text": "घरेलू प्रत्यावर्ती धारा (AC) आवृत्ति 50 Hz · Class 10 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem10_reactivity_series_zn_cu",
+      "diagramType": "metal_displacement",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "arrow", "x1": 0.20, "y1": 0.46, "x2": 0.80, "y2": 0.46, "color": "teal", "animated": true },
+        { "type": "formula", "text": "Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s)", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "विस्थापन अभिक्रिया (अधिक क्रियाशील धातु द्वारा) · Class 10 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem10_ionic_bond_nacl",
+      "diagramType": "electrovalent_transfer",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "circle", "x": 0.34, "y": 0.46, "r": 0.09, "color": "coral", "animated": true },
+        { "type": "arrow", "x1": 0.44, "y1": 0.46, "x2": 0.56, "y2": 0.46, "color": "amber", "animated": true },
+        { "type": "circle", "x": 0.66, "y": 0.46, "r": 0.09, "color": "blue", "animated": true },
+        { "type": "formula", "text": "Na + Cl → Na⁺ + Cl⁻  (Electron Transfer)", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "आयनिक (विद्युत संयोजी) आबंध निर्माण · Class 10 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio10_sex_determination_xy",
+      "diagramType": "human_chromosomes_xy",
+      "bgTint": "green",
+      "shapes": [
+        { "type": "circle", "x": 0.36, "y": 0.46, "r": 0.09, "color": "pink", "animated": true },
+        { "type": "circle", "x": 0.64, "y": 0.46, "r": 0.09, "color": "blue", "animated": true },
+        { "type": "formula", "text": "Female = XX (50%)  |  Male = XY (50%)", "color": "green", "size": "large" }
+      ],
+      "labels": [
+        { "text": "मानव में लिंग निर्धारण (XX व XY गुणसूत्र) · Class 10 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_elastic_collision_1d",
+      "diagramType": "head_on_elastic_v",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "circle", "x": 0.34, "y": 0.46, "r": 0.08, "color": "blue", "animated": true },
+        { "type": "circle", "x": 0.66, "y": 0.46, "r": 0.08, "color": "teal", "animated": true },
+        { "type": "formula", "text": "e = (v₂ - v₁) / (u₁ - u₂) = 1  (Elastic)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "पूर्णतः प्रत्यास्थ टक्कर व प्रत्यवस्थान गुणांक (e = 1) · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_moment_inertia_ring_disc",
+      "diagramType": "moi_ring_vs_disc",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "circle", "x": 0.34, "y": 0.46, "r": 0.13, "color": "purple", "strokeOnly": true },
+        { "type": "circle", "x": 0.66, "y": 0.46, "r": 0.13, "color": "teal" },
+        { "type": "formula", "text": "I_ring = M·R²   |   I_disc = ½·M·R²", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "वलय (Ring) व चकती (Disc) का जड़त्व आघूर्ण · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_thermal_expansion_linear",
+      "diagramType": "linear_expansion_dl",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "ruler", "x1": 0.18, "y1": 0.46, "x2": 0.82, "y2": 0.46, "color": "amber" },
+        { "type": "formula", "text": "ΔL = L₀ · α · ΔT   |   γ = 3α, β = 2α", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "रेखीय, क्षेत्रीय व आयतन प्रसार गुणांक (α : β : γ = 1 : 2 : 3) · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem11_rydberg_hydrogen_n",
+      "diagramType": "h_spectrum_wave_no",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "orbit", "x": 0.5, "y": 0.46, "r": 0.22, "color": "teal", "speed": 1.5 },
+        { "type": "formula", "text": "ν̄ = 1/λ = 109,677 · (1/n₁² - 1/n₂²) cm⁻¹", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "हाइड्रोजन स्पेक्ट्रम तरंग संख्या सूत्र · Class 11 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_meter_bridge_unknown_r",
+      "diagramType": "meter_bridge_100_l",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "ruler", "x1": 0.16, "y1": 0.46, "x2": 0.84, "y2": 0.46, "color": "blue" },
+        { "type": "formula", "text": "R / S = l / (100 - l)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "मीटर सेतु द्वारा अज्ञात प्रतिरोध ज्ञात करना · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_bohr_quantization_mvr",
+      "diagramType": "angular_mom_nh_2pi",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "orbit", "x": 0.5, "y": 0.46, "r": 0.22, "color": "purple", "speed": 1.5 },
+        { "type": "formula", "text": "L = m · v · r = (n · h) / (2π)", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "बोर का कोणीय संवेग क्वांटीकरण नियम · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem12_integrated_zero_half",
+      "diagramType": "zero_order_half_life",
+      "bgTint": "coral",
+      "shapes": [
+        { "type": "box", "x": 0.28, "y": 0.34, "w": 0.44, "h": 0.22, "color": "coral" },
+        { "type": "formula", "text": "Zero Order: t_1/2 = [R]₀ / (2k)  (∝ [R]₀)", "color": "coral", "size": "large" }
+      ],
+      "labels": [
+        { "text": "शून्य कोटि अभिक्रिया की अर्ध-आयु · Class 12 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio12_exponential_growth_nt",
+      "diagramType": "j_shaped_pop_growth",
+      "bgTint": "green",
+      "shapes": [
+        { "type": "arrow", "x1": 0.22, "y1": 0.58, "x2": 0.78, "y2": 0.26, "color": "green", "animated": true },
+        { "type": "formula", "text": "dN / dt = r · N   ⇒   N_t = N₀ · e^(rt)", "color": "green", "size": "large" }
+      ],
+      "labels": [
+        { "text": "चरघातांकी समष्टि वृद्धि (J-आकार वक्र) · Class 12 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy9_kinetic_potential_sum",
+      "diagramType": "mechanical_sum_ke_pe",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "circle", "x": 0.34, "y": 0.46, "r": 0.09, "color": "amber", "animated": true },
+        { "type": "circle", "x": 0.66, "y": 0.46, "r": 0.09, "color": "blue", "animated": true },
+        { "type": "formula", "text": "Mechanical Energy = KE + PE", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "यांत्रिक ऊर्जा = गतिज ऊर्जा + स्थितिज ऊर्जा · Class 9 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy9_echo_speed_relation",
+      "diagramType": "echo_distance_vt_2",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "arrow", "x1": 0.20, "y1": 0.42, "x2": 0.78, "y2": 0.42, "color": "purple", "animated": true },
+        { "type": "arrow", "x1": 0.78, "y1": 0.52, "x2": 0.20, "y2": 0.52, "color": "teal", "animated": true },
+        { "type": "formula", "text": "Distance (d) = (Speed × Time) / 2", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "प्रतिध्वनि परावर्तक सतह की दूरी सूत्र · Class 9 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem9_neutrons_a_minus_z",
+      "diagramType": "neutron_calc_az",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.11, "color": "amber", "animated": true },
+        { "type": "formula", "text": "Number of Neutrons (n) = A - Z", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "द्रव्यमान संख्या व परमाणु क्रमांक से न्यूट्रॉन · Class 9 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem9_solute_volume_percent",
+      "diagramType": "volume_conc_pct",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "box", "x": 0.28, "y": 0.36, "w": 0.44, "h": 0.20, "color": "teal" },
+        { "type": "formula", "text": "Vol% = (Solute Vol / Solution Vol) × 100", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "विलयन का आयतन प्रतिशत सूत्र · Class 9 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio9_lysosome_suicidal_bag",
+      "diagramType": "lysosome_hydrolytic",
+      "bgTint": "coral",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.12, "color": "coral", "animated": true },
+        { "type": "formula", "text": "Lysosomes → Digestive / Suicidal Bags", "color": "coral", "size": "large" }
+      ],
+      "labels": [
+        { "text": "लाइसोसोम: अपशिष्ट निपटाने वाला तंत्र · Class 9 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy10_dioptre_focal_length",
+      "diagramType": "power_inverse_f",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "line", "x1": 0.15, "y1": 0.46, "x2": 0.85, "y2": 0.46, "color": "blue" },
+        { "type": "formula", "text": "Power (D) = 1 / f (in meters)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "डायोप्टर (D) व फोकस दूरी संबंध · Class 10 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy10_parallel_two_resistors",
+      "diagramType": "two_parallel_req",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "flow", "x": 0.24, "y": 0.36, "w": 0.52, "h": 0.08, "color": "teal", "animated": true },
+        { "type": "flow", "x": 0.24, "y": 0.48, "w": 0.52, "h": 0.08, "color": "blue", "animated": true },
+        { "type": "formula", "text": "R_parallel = (R₁ × R₂) / (R₁ + R₂)", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "दो समानांतर प्रतिरोधों का परिणामी प्रतिरोध · Class 10 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem10_ethyl_alcohol_c2h5oh",
+      "diagramType": "ethanol_structure_f",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "box", "x": 0.28, "y": 0.36, "w": 0.44, "h": 0.20, "color": "purple" },
+        { "type": "formula", "text": "Ethanol = C₂H₅OH (CH₃CH₂OH)", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "एथेनॉल (ऐल्कोहॉल) सूत्र · Class 10 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem10_ester_formation_rxn",
+      "diagramType": "esterification_sweet",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "arrow", "x1": 0.22, "y1": 0.46, "x2": 0.78, "y2": 0.46, "color": "amber", "animated": true },
+        { "type": "formula", "text": "Carboxylic Acid + Alcohol → Ester + H₂O", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "एस्टर निर्माण अभिक्रिया · Class 10 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio10_ovulation_cycle_day14",
+      "diagramType": "menstrual_day14",
+      "bgTint": "green",
+      "shapes": [
+        { "type": "orbit", "x": 0.5, "y": 0.46, "r": 0.20, "color": "green", "speed": 1.4 },
+        { "type": "formula", "text": "Ovulation Around Day 14 (28-Day Cycle)", "color": "green", "size": "large" }
+      ],
+      "labels": [
+        { "text": "आर्तव चक्र में अंडोत्सर्ग अवस्था · Class 10 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_max_height_u2_sin2",
+      "diagramType": "projectile_height_eq",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "arrow", "x1": 0.5, "y1": 0.62, "x2": 0.5, "y2": 0.26, "color": "blue", "animated": true },
+        { "type": "formula", "text": "H_max = (u² · sin²θ) / (2 · g)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "प्रक्षेप्य की अधिकतम ऊँचाई सूत्र · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_angular_momentum_mvrsin",
+      "diagramType": "angular_mom_eq",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "orbit", "x": 0.5, "y": 0.46, "r": 0.22, "color": "purple", "speed": 1.5 },
+        { "type": "formula", "text": "L = m · v · r · sinθ   (τ = dL / dt)", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "कोणीय संवेग व बल आघूर्ण संबंध · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_surface_tension_f_by_l",
+      "diagramType": "surface_tension_eq",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "line", "x1": 0.20, "y1": 0.46, "x2": 0.80, "y2": 0.46, "color": "teal" },
+        { "type": "formula", "text": "Surface Tension (T) = Force / Length", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "पृष्ठ तनाव (T = F / L) सूत्र · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_capillary_height_h",
+      "diagramType": "capillary_rise_eq",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "box", "x": 0.44, "y": 0.28, "w": 0.12, "h": 0.34, "color": "amber" },
+        { "type": "formula", "text": "h = (2 · T · cosθ) / (r · ρ · g)", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "केशिका नली में द्रव की ऊँचाई (h) · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem11_gas_density_pm_rt",
+      "diagramType": "gas_density_eq",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "box", "x": 0.26, "y": 0.34, "w": 0.48, "h": 0.24, "color": "blue" },
+        { "type": "formula", "text": "Density (d) = (P · M) / (R · T)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "गैस घनत्व व मोलर द्रव्यमान संबंध · Class 11 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem11_entropy_qrev_by_t",
+      "diagramType": "entropy_change_eq",
+      "bgTint": "coral",
+      "shapes": [
+        { "type": "circle", "x": 0.38, "y": 0.46, "r": 0.06, "color": "coral", "animated": true },
+        { "type": "circle", "x": 0.62, "y": 0.46, "r": 0.08, "color": "amber", "animated": true },
+        { "type": "formula", "text": "ΔS = ΔH_fusion / T_melt", "color": "coral", "size": "large" }
+      ],
+      "labels": [
+        { "text": "गलन एन्ट्रॉपी परिवर्तन सूत्र · Class 11 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_rc_charging_charge_q",
+      "diagramType": "capacitor_charge_t",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "flow", "x": 0.20, "y": 0.42, "w": 0.60, "h": 0.12, "color": "blue", "animated": true },
+        { "type": "formula", "text": "q = Q₀ · (1 - e^(-t / τ))   (τ = RC)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "RC परिपथ में आवेशन व समय नियतांक (τ) · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_parallel_wires_force_unit",
+      "diagramType": "two_wires_force_l",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "line", "x1": 0.36, "y1": 0.24, "x2": 0.36, "y2": 0.66, "color": "teal" },
+        { "type": "line", "x1": 0.64, "y1": 0.24, "x2": 0.64, "y2": 0.66, "color": "blue" },
+        { "type": "formula", "text": "f = (μ₀ · I₁ · I₂) / (2 · π · d)", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "प्रति एकांक लंबाई चुंबकीय बल (f) · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_toroid_b_field",
+      "diagramType": "toroid_magnetic_eq",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "orbit", "x": 0.5, "y": 0.46, "r": 0.22, "color": "purple", "speed": 1.5 },
+        { "type": "formula", "text": "B_toroid = (μ₀ · N · I) / (2πr)", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "टोरॉयड अक्षीय चुंबकीय क्षेत्र सूत्र · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_lc_oscillation_freq_0",
+      "diagramType": "lc_oscillator_w0",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "orbit", "x": 0.5, "y": 0.46, "r": 0.20, "color": "amber", "speed": 1.7 },
+        { "type": "formula", "text": "f₀ = 1 / (2π · √(L · C))", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "LC दोलन आवृत्ति सूत्र · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_interference_path_diff_dx",
+      "diagramType": "path_diff_bright_dark",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "arrow", "x1": 0.20, "y1": 0.46, "x2": 0.80, "y2": 0.46, "color": "blue", "animated": true },
+        { "type": "formula", "text": "Bright: Δx = mλ  |  Dark: Δx = (m + ½)λ", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "संपोषी व विनाशी व्यतिकरण पथांतर · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_nuclear_binding_e_mev",
+      "diagramType": "binding_energy_defect",
+      "bgTint": "coral",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.12, "color": "coral", "animated": true },
+        { "type": "formula", "text": "Binding Energy = Δm · c²", "color": "coral", "size": "large" }
+      ],
+      "labels": [
+        { "text": "द्रव्यमान क्षति (Δm) व बंधन ऊर्जा · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem12_gibbs_nfe_cell",
+      "diagramType": "delta_g_neg_nfe",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "flow", "x": 0.20, "y": 0.42, "w": 0.60, "h": 0.12, "color": "teal", "animated": true },
+        { "type": "formula", "text": "ΔG = -n · F · E_cell", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "विद्युत रासायनिक कार्य व गिब्स ऊर्जा · Class 12 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem12_molality_moles_kg",
+      "diagramType": "molality_m_eq",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "box", "x": 0.28, "y": 0.36, "w": 0.44, "h": 0.20, "color": "purple" },
+        { "type": "formula", "text": "m = n_solute / kg_solvent", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "मोललता (m) ताप से स्वतंत्र सांद्रता · Class 12 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio12_genetic_code_64_triplets",
+      "diagramType": "codons_61_3",
+      "bgTint": "green",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.12, "color": "green", "animated": true },
+        { "type": "formula", "text": "Start Codon = AUG  |  Stop = UAA, UAG, UGA", "color": "green", "size": "large" }
+      ],
+      "labels": [
+        { "text": "प्रारंभ व समापन कोडॉन · Class 12 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio12_logistic_growth_verhulst",
+      "diagramType": "verhulst_pearl_s",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "flow", "x": 0.20, "y": 0.42, "w": 0.60, "h": 0.12, "color": "amber", "animated": true },
+        { "type": "formula", "text": "S-Shaped Logistic Growth (Carrying Capacity K)", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "लॉजिस्टिक वृद्धि (S-आकार वक्र) · Class 12 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy9_acceleration_due_to_gravity_moon",
+      "diagramType": "moon_gravity_one_sixth",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.12, "color": "purple", "animated": true },
+        { "type": "formula", "text": "g_moon ≈ g_earth / 6 ≈ 1.63 m/s²", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "चंद्रमा पर गुरुत्वीय त्वरण पृथ्वी का लगभग 1/6 · Class 9 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy9_work_negative_friction",
+      "diagramType": "opposing_force_work",
+      "bgTint": "coral",
+      "shapes": [
+        { "type": "box", "x": 0.36, "y": 0.38, "w": 0.24, "h": 0.18, "color": "blue" },
+        { "type": "arrow", "x1": 0.62, "y1": 0.47, "x2": 0.86, "y2": 0.47, "color": "teal", "animated": true },
+        { "type": "arrow", "x1": 0.34, "y1": 0.47, "x2": 0.12, "y2": 0.47, "color": "coral", "animated": true },
+        { "type": "formula", "text": "W < 0 when θ > 90° (e.g., Friction)", "color": "coral", "size": "large" }
+      ],
+      "labels": [
+        { "text": "ऋणात्मक कार्य (विस्थापन के विपरीत बल) · Class 9 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem9_boiling_point_water_k",
+      "diagramType": "water_boil_373k",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "box", "x": 0.28, "y": 0.34, "w": 0.44, "h": 0.22, "color": "blue" },
+        { "type": "formula", "text": "Water Boiling Pt = 100°C = 373.15 K", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "जल का क्वथनांक सेल्सियस व केल्विन में · Class 9 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem9_electron_charge_mass",
+      "diagramType": "subatomic_electron_e",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.08, "color": "teal", "animated": true },
+        { "type": "formula", "text": "Electron Charge = -1.6 × 10⁻¹⁹ C", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "इलेक्ट्रॉन का आवेश (-1.6 × 10⁻¹⁹ C) · Class 9 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio9_parenchyma_storage",
+      "diagramType": "parenchyma_chlorenchyma",
+      "bgTint": "green",
+      "shapes": [
+        { "type": "box", "x": 0.28, "y": 0.34, "w": 0.44, "h": 0.22, "color": "green" },
+        { "type": "formula", "text": "Parenchyma → Food Storage & Photosynthesis", "color": "green", "size": "large" }
+      ],
+      "labels": [
+        { "text": "मृदूतक (Parenchyma) ऊतक कार्य · Class 9 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy10_refraction_glass_slab",
+      "diagramType": "lateral_shift_slab",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "box", "x": 0.34, "y": 0.30, "w": 0.32, "h": 0.30, "color": "blue" },
+        { "type": "arrow", "x1": 0.16, "y1": 0.34, "x2": 0.84, "y2": 0.56, "color": "teal", "animated": true },
+        { "type": "formula", "text": "Emergent Ray || Incident Ray (Lateral Shift)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "काँच के आयताकार स्लैब से पार्श्विक विस्थापन · Class 10 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy10_fuse_wire_safety",
+      "diagramType": "electric_fuse_melting",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "flow", "x": 0.22, "y": 0.42, "w": 0.56, "h": 0.12, "color": "amber", "animated": true },
+        { "type": "formula", "text": "Fuse = Low Melting Pt, Connected in Series", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "विद्युत फ्यूज सुरक्षा सिद्धांत · Class 10 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem10_exothermic_endothermic",
+      "diagramType": "heat_release_absorb",
+      "bgTint": "coral",
+      "shapes": [
+        { "type": "arrow", "x1": 0.5, "y1": 0.46, "x2": 0.82, "y2": 0.26, "color": "coral", "animated": true },
+        { "type": "formula", "text": "Exothermic (Heat Out) vs Endothermic (Heat In)", "color": "coral", "size": "large" }
+      ],
+      "labels": [
+        { "text": "ऊष्माक्षेपी व ऊष्माशोषी अभिक्रियाएँ · Class 10 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem10_functional_group_oh_cooh",
+      "diagramType": "alcohol_acid_groups",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "box", "x": 0.24, "y": 0.36, "w": 0.22, "h": 0.20, "color": "teal" },
+        { "type": "box", "x": 0.54, "y": 0.36, "w": 0.22, "h": 0.20, "color": "purple" },
+        { "type": "formula", "text": "Alcohol: -OH  |  Carboxylic Acid: -COOH", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "प्रमुख क्रियात्मक समूह (-OH व -COOH) · Class 10 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio10_hormone_insulin_glucose",
+      "diagramType": "pancreas_insulin_sugar",
+      "bgTint": "green",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.12, "color": "green", "animated": true },
+        { "type": "formula", "text": "Insulin (Pancreas) → Lowers Blood Glucose", "color": "green", "size": "large" }
+      ],
+      "labels": [
+        { "text": "इंसुलिन हार्मोन द्वारा रक्त शर्करा नियंत्रण · Class 10 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_shm_max_velocity",
+      "diagramType": "shm_vmax_w_a",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "orbit", "x": 0.5, "y": 0.46, "r": 0.22, "color": "blue", "speed": 1.6 },
+        { "type": "formula", "text": "v_max = ω · A   |   a_max = ω² · A", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "सरल आवर्त गति में अधिकतम वेग व त्वरण · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_isothermal_pv_const",
+      "diagramType": "isothermal_boyle_eq",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "box", "x": 0.28, "y": 0.34, "w": 0.44, "h": 0.22, "color": "purple" },
+        { "type": "formula", "text": "Isothermal (Constant T): P · V = Constant", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "समतापी प्रक्रम (नियत ताप) समीकरण · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_beats_frequency_diff",
+      "diagramType": "acoustic_beats_f1_f2",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "orbit", "x": 0.42, "y": 0.46, "r": 0.14, "color": "teal", "speed": 1.4 },
+        { "type": "orbit", "x": 0.58, "y": 0.46, "r": 0.14, "color": "blue", "speed": 1.7 },
+        { "type": "formula", "text": "Beat Frequency (f_beat) = |f₁ - f₂|", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "विसंद (Beats) आवृत्ति सूत्र · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem11_ionic_product_pkw",
+      "diagramType": "pkw_ph_poh_eq",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.11, "color": "amber", "animated": true },
+        { "type": "formula", "text": "pK_w = -log₁₀(K_w) = 14 (at 298 K)", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "pK_w का मान व संबंध · Class 11 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_gauss_infinite_sheet",
+      "diagramType": "sheet_charge_sigma_2e0",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "line", "x1": 0.5, "y1": 0.22, "x2": 0.5, "y2": 0.66, "color": "blue" },
+        { "type": "arrow", "x1": 0.52, "y1": 0.44, "x2": 0.82, "y2": 0.44, "color": "teal", "animated": true },
+        { "type": "formula", "text": "E_sheet = σ / (2 · ε₀)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "अनंत समतल आवेशित चादर से विद्युत क्षेत्र · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_gauss_line_charge",
+      "diagramType": "linear_charge_lambda_2pere0",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "line", "x1": 0.5, "y1": 0.22, "x2": 0.5, "y2": 0.66, "color": "purple" },
+        { "type": "arrow", "x1": 0.52, "y1": 0.44, "x2": 0.82, "y2": 0.44, "color": "coral", "animated": true },
+        { "type": "formula", "text": "E_line = λ / (2 · π · ε₀ · r)", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "अनंत रेखीय आवेश से दूरी r पर विद्युत क्षेत्र · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_magnetic_susceptibility",
+      "diagramType": "chi_m_mu_r_minus_1",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "box", "x": 0.28, "y": 0.34, "w": 0.44, "h": 0.22, "color": "teal" },
+        { "type": "formula", "text": "μ_r = 1 + χ_m   |   M = χ_m · H", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "चुंबकीय प्रवृत्ति (χ_m) व आपेक्षिक पारगम्यता · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_de_broglie_photon_p",
+      "diagramType": "photon_momentum_h_lam",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "arrow", "x1": 0.18, "y1": 0.46, "x2": 0.82, "y2": 0.46, "color": "amber", "animated": true },
+        { "type": "formula", "text": "Photon Momentum (p) = h / λ = E / c", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "फोटॉन का संवेग सूत्र (h / λ) · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem12_relative_lowering_vp",
+      "diagramType": "raoult_mole_frac_solute",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "box", "x": 0.26, "y": 0.34, "w": 0.48, "h": 0.22, "color": "blue" },
+        { "type": "formula", "text": "(p°_A - p_A) / p°_A = x_solute", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "वाष्प दाब का आपेक्षिक अवनमन · Class 12 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem12_integrated_first_order_eq",
+      "diagramType": "ln_a0_by_a_kt",
+      "bgTint": "coral",
+      "shapes": [
+        { "type": "flow", "x": 0.20, "y": 0.42, "w": 0.60, "h": 0.12, "color": "coral", "animated": true },
+        { "type": "formula", "text": "ln([A]₀ / [A]) = k · t", "color": "coral", "size": "large" }
+      ],
+      "labels": [
+        { "text": "प्रथम कोटि अभिक्रिया समाकलित समीकरण · Class 12 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio12_rna_uracil_replacement",
+      "diagramType": "dna_vs_rna_ut",
+      "bgTint": "green",
+      "shapes": [
+        { "type": "circle", "x": 0.36, "y": 0.46, "r": 0.09, "color": "blue", "animated": true },
+        { "type": "circle", "x": 0.64, "y": 0.46, "r": 0.09, "color": "green", "animated": true },
+        { "type": "formula", "text": "RNA Has Uracil (U) Instead of Thymine (T)", "color": "green", "size": "large" }
+      ],
+      "labels": [
+        { "text": "RNA में थाइमीन के स्थान पर यूरेसिल · Class 12 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio12_biogas_methanogens",
+      "diagramType": "ch4_biogas_microbes",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.12, "color": "teal", "animated": true },
+        { "type": "formula", "text": "Methanogens → Biogas (Mainly CH₄)", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "मेथेनोजन्स द्वारा बायोगैस (मीथेन) उत्पादन · Class 12 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy9_sound_speed_v_lam_f",
+      "diagramType": "wave_speed_n_lam",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "orbit", "x": 0.5, "y": 0.46, "r": 0.22, "color": "purple", "speed": 1.5 },
+        { "type": "formula", "text": "Wave Speed (v) = Frequency × Wavelength", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "तरंग की चाल = आवृत्ति × तरंगदैर्ध्य · Class 9 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem9_atomicity_molecules",
+      "diagramType": "molecule_atom_count",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "circle", "x": 0.36, "y": 0.46, "r": 0.08, "color": "amber", "animated": true },
+        { "type": "circle", "x": 0.64, "y": 0.46, "r": 0.08, "color": "amber", "animated": true },
+        { "type": "formula", "text": "Atomicity = No. of Atoms in 1 Molecule", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "परमाणुकता (अणु में परमाणुओं की संख्या) · Class 9 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio9_sclerenchyma_lignin",
+      "diagramType": "sclerenchyma_cell_wall",
+      "bgTint": "green",
+      "shapes": [
+        { "type": "box", "x": 0.28, "y": 0.34, "w": 0.44, "h": 0.22, "color": "green" },
+        { "type": "formula", "text": "Sclerenchyma → Thick Lignin Wall, Strength", "color": "green", "size": "large" }
+      ],
+      "labels": [
+        { "text": "दृढ़ोतक (Sclerenchyma) पादप को दृढ़ता · Class 9 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy10_power_watt_definition",
+      "diagramType": "watt_joule_per_sec",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "flow", "x": 0.22, "y": 0.42, "w": 0.56, "h": 0.12, "color": "blue", "animated": true },
+        { "type": "formula", "text": "1 Watt = 1 Joule / 1 Second (J/s)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "शक्ति का SI मात्रक वॉट (1 W = 1 J/s) · Class 10 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy10_presbyopia_bifocal",
+      "diagramType": "bifocal_lens_correction",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.15, "color": "purple", "strokeOnly": true },
+        { "type": "formula", "text": "Presbyopia → Bifocal Lens (Concave + Convex)", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "जरा-दूरदृष्टिता निवारण द्विफोकसी लेंस · Class 10 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem10_alc_alkene_alkyne_compare",
+      "diagramType": "hydrocarbon_series_3",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "box", "x": 0.18, "y": 0.36, "w": 0.20, "h": 0.18, "color": "blue" },
+        { "type": "box", "x": 0.40, "y": 0.36, "w": 0.20, "h": 0.18, "color": "teal" },
+        { "type": "box", "x": 0.62, "y": 0.36, "w": 0.20, "h": 0.18, "color": "purple" },
+        { "type": "formula", "text": "CₙH₂ₙ₊₂  |  CₙH₂ₙ  |  CₙH₂ₙ₋₂", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "ऐल्केन, ऐल्कीन व ऐल्काइन सामान्य सूत्र · Class 10 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem10_rancidity_antioxidants",
+      "diagramType": "fat_oxidation_prevention",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "box", "x": 0.28, "y": 0.34, "w": 0.44, "h": 0.22, "color": "amber" },
+        { "type": "formula", "text": "Rancidity = Oxidation of Fats/Oils (N₂ Packing)", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "विकृतगंधिता व नाइट्रोजन गैस से बचाव · Class 10 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio10_budding_yeast_hydra",
+      "diagramType": "asexual_budding_growth",
+      "bgTint": "green",
+      "shapes": [
+        { "type": "circle", "x": 0.44, "y": 0.46, "r": 0.11, "color": "green", "animated": true },
+        { "type": "circle", "x": 0.60, "y": 0.42, "r": 0.05, "color": "teal", "animated": true },
+        { "type": "formula", "text": "Budding → Outgrowth Detaches as New Organism", "color": "green", "size": "large" }
+      ],
+      "labels": [
+        { "text": "मुकुलन (Budding: यीस्ट व हाइड्रा में) · Class 10 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_work_zero_perpendicular",
+      "diagramType": "work_theta_90_zero",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "arrow", "x1": 0.20, "y1": 0.56, "x2": 0.80, "y2": 0.56, "color": "blue", "animated": true },
+        { "type": "arrow", "x1": 0.50, "y1": 0.56, "x2": 0.50, "y2": 0.22, "color": "coral", "animated": true },
+        { "type": "formula", "text": "W = F·s·cos(90°) = 0 (Perpendicular Force)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "लंबवत बल द्वारा किया गया कार्य शून्य · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_moment_inertia_rod_center",
+      "diagramType": "moi_thin_rod_ml2_12",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "ruler", "x1": 0.20, "y1": 0.46, "x2": 0.80, "y2": 0.46, "color": "purple" },
+        { "type": "line", "x1": 0.50, "y1": 0.24, "x2": 0.50, "y2": 0.66, "color": "teal" },
+        { "type": "formula", "text": "I_rod (Center) = (1 / 12) · M · L²", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "पतली छड़ के केंद्र से लंबवत अक्ष पर जड़त्व आघूर्ण · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_excess_pressure_bubble",
+      "diagramType": "soap_bubble_4t_r",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.15, "color": "teal", "strokeOnly": true, "animated": true },
+        { "type": "formula", "text": "Soap Bubble ΔP = 4T / r  |  Drop = 2T / r", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "साबुन के बुलबुले व बूँद के भीतर आधिक्य दाब · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_isobaric_v_t_const",
+      "diagramType": "isobaric_charles_eq",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "box", "x": 0.28, "y": 0.34, "w": 0.44, "h": 0.22, "color": "amber" },
+        { "type": "formula", "text": "Isobaric (Constant P): V / T = Constant", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "समदाबी प्रक्रम (नियत दाब) समीकरण · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem11_de_broglie_electron_mv",
+      "diagramType": "electron_wavelength_h_mv",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "orbit", "x": 0.5, "y": 0.46, "r": 0.22, "color": "blue", "speed": 1.6 },
+        { "type": "formula", "text": "λ_e = h / (m_e · v)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "गतिमान इलेक्ट्रॉन की डी-ब्रोग्ली तरंगदैर्ध्य · Class 11 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem11_ka_kb_conjugate_kw",
+      "diagramType": "conjugate_ka_kb_kw",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "circle", "x": 0.36, "y": 0.46, "r": 0.08, "color": "purple", "animated": true },
+        { "type": "circle", "x": 0.64, "y": 0.46, "r": 0.08, "color": "teal", "animated": true },
+        { "type": "formula", "text": "K_a · K_b = K_w (for Conjugate Acid-Base Pair)", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "संयुग्मी अम्ल-क्षार युग्म के लिए K_a व K_b संबंध · Class 11 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_gauss_conducting_sphere_in",
+      "diagramType": "hollow_conductor_e_zero",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.16, "color": "blue", "strokeOnly": true },
+        { "type": "formula", "text": "Inside Charged Conductor: E = 0, V = Constant", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "आवेशित चालक के भीतर विद्युत क्षेत्र शून्य · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_mobility_mu_vd_e",
+      "diagramType": "charge_mobility_mu",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "flow", "x": 0.20, "y": 0.42, "w": 0.60, "h": 0.12, "color": "teal", "animated": true },
+        { "type": "formula", "text": "Mobility (μ) = v_d / E   (m² V⁻¹ s⁻¹)", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "आवेश वाहक गतिशीलता (μ = v_d / E) · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_curie_law_paramagnet",
+      "diagramType": "paramagnetic_chi_c_t",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "box", "x": 0.28, "y": 0.34, "w": 0.44, "h": 0.22, "color": "purple" },
+        { "type": "formula", "text": "Curie Law: χ_m = C / T", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "क्यूरी का नियम (अनुचुंबकीय प्रवृत्ति ∝ 1/T) · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy12_photon_energy_ev_lam",
+      "diagramType": "photon_e_12400_lam",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "arrow", "x1": 0.18, "y1": 0.46, "x2": 0.82, "y2": 0.46, "color": "amber", "animated": true },
+        { "type": "formula", "text": "E (eV) ≈ 1242 / λ (in nm)", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "फोटॉन ऊर्जा (eV) व तरंगदैर्ध्य (nm) संबंध · Class 12 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem12_osmotic_pi_crt",
+      "diagramType": "van_t_hoff_pi_crt",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "box", "x": 0.28, "y": 0.34, "w": 0.44, "h": 0.22, "color": "blue" },
+        { "type": "formula", "text": "π = M · R · T   (M = Molarity)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "परासरण दाब समीकरण (π = MRT) · Class 12 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem12_rate_constant_unit_n",
+      "diagramType": "order_rate_k_unit",
+      "bgTint": "coral",
+      "shapes": [
+        { "type": "flow", "x": 0.20, "y": 0.42, "w": 0.60, "h": 0.12, "color": "coral", "animated": true },
+        { "type": "formula", "text": "Unit of k for Order n = (mol/L)^(1-n) · s⁻¹", "color": "coral", "size": "large" }
+      ],
+      "labels": [
+        { "text": "n-वीं कोटि अभिक्रिया के वेग स्थिरांक (k) का मात्रक · Class 12 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio12_okazaki_fragments_lagging",
+      "diagramType": "lagging_strand_dna_ligase",
+      "bgTint": "green",
+      "shapes": [
+        { "type": "flow", "x": 0.22, "y": 0.42, "w": 0.24, "h": 0.10, "color": "green", "animated": true },
+        { "type": "flow", "x": 0.54, "y": 0.42, "w": 0.24, "h": 0.10, "color": "teal", "animated": true },
+        { "type": "formula", "text": "Lagging Strand → Okazaki Fragments (Joined by Ligase)", "color": "green", "size": "large" }
+      ],
+      "labels": [
+        { "text": "ओकाजाकी खंड व DNA लाइगेज एंजाइम · Class 12 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio12_mutualism_plus_plus",
+      "diagramType": "symbiosis_plus_plus",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "circle", "x": 0.36, "y": 0.46, "r": 0.09, "color": "green", "animated": true },
+        { "type": "circle", "x": 0.64, "y": 0.46, "r": 0.09, "color": "teal", "animated": true },
+        { "type": "formula", "text": "Mutualism (+ , +) : Both Species Benefit", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "सहजीविता / पारस्परिकता (+ , +) अंतःक्रिया · Class 12 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy9_thrust_vs_pressure_area",
+      "diagramType": "area_inverse_pressure",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "box", "x": 0.38, "y": 0.36, "w": 0.24, "h": 0.18, "color": "purple" },
+        { "type": "formula", "text": "Smaller Area (A) ⇒ Greater Pressure (P) for Same F", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "कम क्षेत्रफल पर अधिक दाब का सिद्धांत · Class 9 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem9_latent_heat_vaporization",
+      "diagramType": "liquid_gas_latent_v",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "box", "x": 0.24, "y": 0.36, "w": 0.20, "h": 0.20, "color": "blue" },
+        { "type": "arrow", "x1": 0.45, "y1": 0.46, "x2": 0.55, "y2": 0.46, "color": "amber", "animated": true },
+        { "type": "circle", "x": 0.68, "y": 0.46, "r": 0.09, "color": "teal", "animated": true },
+        { "type": "formula", "text": "Q = m · L_v   (Water L_v ≈ 2.26 × 10⁶ J/kg)", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "वाष्पन की गुप्त ऊष्मा (Latent Heat of Vaporization) · Class 9 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio9_collenchyma_flexibility",
+      "diagramType": "collenchyma_bending_support",
+      "bgTint": "green",
+      "shapes": [
+        { "type": "box", "x": 0.28, "y": 0.34, "w": 0.44, "h": 0.22, "color": "green" },
+        { "type": "formula", "text": "Collenchyma → Mechanical Support & Flexibility", "color": "green", "size": "large" }
+      ],
+      "labels": [
+        { "text": "स्थूलकोण ऊतक (Collenchyma) लचीलापन व सहारा · Class 9 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy10_twinkling_atmospheric_ref",
+      "diagramType": "star_twinkle_refraction",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.09, "color": "amber", "animated": true },
+        { "type": "formula", "text": "Star Twinkling ← Continuous Atmospheric Refraction", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "तारों का टिमटिमाना: वायुमंडलीय अपवर्तन · Class 10 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem10_mendeleev_periodic_law",
+      "diagramType": "atomic_mass_periodicity",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "box", "x": 0.26, "y": 0.34, "w": 0.48, "h": 0.22, "color": "teal" },
+        { "type": "formula", "text": "Properties = Periodic Function of Atomic Mass", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "मेंडलीव का आवर्त नियम (परमाणु द्रव्यमान) · Class 10 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio10_regeneration_planaria",
+      "diagramType": "planaria_fragment_regrow",
+      "bgTint": "green",
+      "shapes": [
+        { "type": "box", "x": 0.22, "y": 0.38, "w": 0.16, "h": 0.16, "color": "green" },
+        { "type": "box", "x": 0.42, "y": 0.38, "w": 0.16, "h": 0.16, "color": "teal" },
+        { "type": "box", "x": 0.62, "y": 0.38, "w": 0.16, "h": 0.16, "color": "blue" },
+        { "type": "formula", "text": "Regeneration → Whole Body from Cut Fragments", "color": "green", "size": "large" }
+      ],
+      "labels": [
+        { "text": "पुनरुद्भवन (Regeneration: प्लेनेरिया में) · Class 10 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_inelastic_collision_e0",
+      "diagramType": "perfectly_inelastic_e0",
+      "bgTint": "coral",
+      "shapes": [
+        { "type": "circle", "x": 0.36, "y": 0.46, "r": 0.08, "color": "coral", "animated": true },
+        { "type": "circle", "x": 0.64, "y": 0.46, "r": 0.08, "color": "blue", "animated": true },
+        { "type": "formula", "text": "Perfectly Inelastic: e = 0, Objects Stick Together", "color": "coral", "size": "large" }
+      ],
+      "labels": [
+        { "text": "पूर्णतः अप्रत्यास्थ टक्कर (e = 0) · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_moment_inertia_solid_sphere",
+      "diagramType": "moi_solid_sphere_2_5mr2",
+      "bgTint": "purple",
+      "shapes": [
+        { "type": "circle", "x": 0.5, "y": 0.46, "r": 0.14, "color": "purple", "animated": true },
+        { "type": "formula", "text": "I_solid_sphere = (2 / 5) · M · R²", "color": "purple", "size": "large" }
+      ],
+      "labels": [
+        { "text": "ठोस गोले का व्यास के परितः जड़त्व आघूर्ण · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "phy11_isochoric_dv_zero",
+      "diagramType": "isochoric_work_zero",
+      "bgTint": "blue",
+      "shapes": [
+        { "type": "box", "x": 0.30, "y": 0.34, "w": 0.40, "h": 0.22, "color": "blue" },
+        { "type": "formula", "text": "Isochoric (ΔV = 0): Work W = 0, ΔQ = ΔU", "color": "blue", "size": "large" }
+      ],
+      "labels": [
+        { "text": "समआयतनिक प्रक्रम (ΔV = 0, कार्य शून्य) · Class 11 Physics", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "chem11_de_broglie_relation_hmv",
+      "diagramType": "de_broglie_momentum_h",
+      "bgTint": "teal",
+      "shapes": [
+        { "type": "orbit", "x": 0.5, "y": 0.46, "r": 0.22, "color": "teal", "speed": 1.6 },
+        { "type": "formula", "text": "λ = h / (m · v)  (Planck Constant h)", "color": "teal", "size": "large" }
+      ],
+      "labels": [
+        { "text": "डी-ब्रोग्ली तरंगदैर्ध्य सूत्र (λ = h/mv) · Class 11 Chemistry", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
+      ]
+    },
+    {
+      "conceptId": "bio12_parasitism_plus_minus",
+      "diagramType": "interaction_plus_minus",
+      "bgTint": "amber",
+      "shapes": [
+        { "type": "circle", "x": 0.36, "y": 0.46, "r": 0.09, "color": "coral", "animated": true },
+        { "type": "circle", "x": 0.64, "y": 0.46, "r": 0.09, "color": "blue", "animated": true },
+        { "type": "formula", "text": "Parasitism / Predation (+ , -) : One Benefits, One Harmed", "color": "amber", "size": "large" }
+      ],
+      "labels": [
+        { "text": "परजीविता व परभक्षण (+ , -) अंतःक्रिया · Class 12 Biology", "x": 0.5, "y": 0.9, "align": "center", "size": "small" }
       ]
     }
   ]
