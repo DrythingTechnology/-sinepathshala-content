@@ -1,2004 +1,69 @@
 {
   "version": "1.0",
-  "note": "High-accuracy Class 9 Chemistry (chem9) Diagram Library for SinePathshala UP Board",
+  "note": "High-accuracy Class 9 Biology (bio9) Diagram Library for SinePathshala UP Board",
   "diagramLibrary": [
     {
-      "conceptId": "chem9_01_t1",
-      "diagramType": "particles",
+      "conceptId": "bio9_05_t1",
+      "diagramType": "cell_discovery",
       "bgTint": "blue",
       "shapes": [
         {
           "type": "box",
-          "id": "beaker_w",
-          "x": 0.14,
-          "y": 0.16,
-          "w": 0.72,
-          "h": 0.54,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "w1",
-          "x": 0.24,
-          "y": 0.3,
-          "r": 0.055,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "w2",
-          "x": 0.42,
-          "y": 0.3,
-          "r": 0.055,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "w3",
-          "x": 0.6,
-          "y": 0.3,
-          "r": 0.055,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "w4",
-          "x": 0.78,
-          "y": 0.3,
-          "r": 0.055,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "w5",
-          "x": 0.24,
-          "y": 0.56,
-          "r": 0.055,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "w6",
-          "x": 0.42,
-          "y": 0.56,
-          "r": 0.055,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "w7",
-          "x": 0.6,
-          "y": 0.56,
-          "r": 0.055,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "w8",
-          "x": 0.78,
-          "y": 0.56,
-          "r": 0.055,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "salt1",
-          "x": 0.33,
-          "y": 0.43,
-          "r": 0.032,
-          "color": "coral",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "salt2",
-          "x": 0.51,
-          "y": 0.43,
-          "r": 0.032,
-          "color": "amber",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "salt3",
-          "x": 0.69,
-          "y": 0.43,
-          "r": 0.032,
-          "color": "coral",
-          "animated": true
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "पदार्थ = द्रव्यमान + आयतन   |   1 L = 1 dm³ = 1000 mL",
-          "color": "blue",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "जल के कणों के रिक्त स्थान में नमक के कण (स्तर स्थिर)",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_01_t2",
-      "diagramType": "diffusion",
-      "bgTint": "purple",
-      "shapes": [
-        {
-          "type": "circle",
-          "id": "incense_c",
-          "x": 0.18,
-          "y": 0.42,
-          "r": 0.075,
-          "color": "coral",
-          "animated": true
-        },
-        {
-          "type": "arrow",
-          "id": "diff_a1",
-          "x1": 0.27,
-          "y1": 0.26,
-          "x2": 0.82,
-          "y2": 0.22,
-          "color": "purple",
-          "animated": true
-        },
-        {
-          "type": "arrow",
-          "id": "diff_a2",
-          "x1": 0.27,
-          "y1": 0.42,
-          "x2": 0.86,
-          "y2": 0.42,
-          "color": "teal",
-          "animated": true
-        },
-        {
-          "type": "arrow",
-          "id": "diff_a3",
-          "x1": 0.27,
-          "y1": 0.58,
-          "x2": 0.82,
-          "y2": 0.6,
-          "color": "amber",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "m_p1",
-          "x": 0.64,
-          "y": 0.32,
-          "r": 0.035,
-          "color": "teal",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "m_p2",
-          "x": 0.74,
-          "y": 0.5,
-          "r": 0.035,
-          "color": "purple",
-          "animated": true
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "तापमान ↑  ⇒  गतिज ऊर्जा ↑  ⇒  विसरण दर ↑",
-          "color": "purple",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "कणों के गुण: रिक्त स्थान • गतिज ऊर्जा • आकर्षण बल",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_01_t3",
-      "diagramType": "states",
-      "bgTint": "teal",
-      "shapes": [
-        {
-          "type": "box",
-          "id": "st_solid",
-          "x": 0.06,
-          "y": 0.16,
-          "w": 0.25,
-          "h": 0.52,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "s_a",
-          "x": 0.13,
-          "y": 0.3,
-          "r": 0.034,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "s_b",
-          "x": 0.24,
-          "y": 0.3,
-          "r": 0.034,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "s_c",
-          "x": 0.13,
-          "y": 0.44,
-          "r": 0.034,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "s_d",
-          "x": 0.24,
-          "y": 0.44,
-          "r": 0.034,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "s_e",
-          "x": 0.13,
-          "y": 0.58,
-          "r": 0.034,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "s_f",
-          "x": 0.24,
-          "y": 0.58,
-          "r": 0.034,
-          "color": "blue"
-        },
-        {
-          "type": "box",
-          "id": "st_liq",
-          "x": 0.375,
-          "y": 0.16,
-          "w": 0.25,
-          "h": 0.52,
-          "color": "teal"
-        },
-        {
-          "type": "circle",
-          "id": "l_a",
-          "x": 0.44,
-          "y": 0.36,
-          "r": 0.034,
-          "color": "teal",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "l_b",
-          "x": 0.56,
-          "y": 0.44,
-          "r": 0.034,
-          "color": "teal"
-        },
-        {
-          "type": "circle",
-          "id": "l_c",
-          "x": 0.46,
-          "y": 0.58,
-          "r": 0.034,
-          "color": "teal",
-          "animated": true
-        },
-        {
-          "type": "box",
-          "id": "st_gas",
-          "x": 0.69,
-          "y": 0.16,
-          "w": 0.25,
-          "h": 0.52,
-          "color": "coral"
-        },
-        {
-          "type": "circle",
-          "id": "g_a",
-          "x": 0.75,
-          "y": 0.26,
-          "r": 0.032,
-          "color": "coral",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "g_b",
-          "x": 0.88,
-          "y": 0.44,
-          "r": 0.032,
-          "color": "coral",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "g_c",
-          "x": 0.77,
-          "y": 0.6,
-          "r": 0.032,
-          "color": "coral",
-          "animated": true
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "ठोस  •  द्रव  •  गैस    |    घनत्व = द्रव्यमान ÷ आयतन",
-          "color": "teal",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "संपीड्यता सबसे अधिक गैस में • द्रव बहते हैं (तरल)",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_01_t4",
-      "diagramType": "heating",
-      "bgTint": "amber",
-      "shapes": [
-        {
-          "type": "box",
-          "id": "p_ice",
-          "x": 0.06,
-          "y": 0.24,
-          "w": 0.22,
-          "h": 0.36,
-          "color": "blue"
-        },
-        {
-          "type": "box",
-          "id": "p_liq",
-          "x": 0.39,
-          "y": 0.24,
-          "w": 0.22,
-          "h": 0.36,
-          "color": "teal"
-        },
-        {
-          "type": "box",
-          "id": "p_gas",
-          "x": 0.72,
-          "y": 0.24,
-          "w": 0.22,
-          "h": 0.36,
-          "color": "coral"
-        },
-        {
-          "type": "arrow",
-          "id": "a_melt",
-          "x1": 0.29,
-          "y1": 0.42,
-          "x2": 0.38,
-          "y2": 0.42,
-          "color": "amber",
-          "animated": true
-        },
-        {
-          "type": "arrow",
-          "id": "a_boil",
-          "x1": 0.62,
-          "y1": 0.42,
-          "x2": 0.71,
-          "y2": 0.42,
-          "color": "red",
-          "animated": true
-        },
-        {
-          "type": "arrow",
-          "id": "a_sub",
-          "x1": 0.17,
-          "y1": 0.16,
-          "x2": 0.83,
-          "y2": 0.16,
-          "color": "purple",
-          "animated": true
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "गलनांक: 273 K (0°C)  |  क्वथनांक: 373 K (100°C)  |  K = °C + 273",
-          "color": "amber",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "गुप्त ऊष्मा • ठोस ⇄ द्रव ⇄ गैस • ऊर्ध्वपातन (कपूर)",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_01_t5",
-      "diagramType": "pressure",
-      "bgTint": "coral",
-      "shapes": [
-        {
-          "type": "box",
-          "id": "c_open",
-          "x": 0.1,
-          "y": 0.16,
-          "w": 0.28,
-          "h": 0.52,
-          "color": "blue"
-        },
-        {
-          "type": "line",
-          "id": "p_top",
-          "x1": 0.1,
-          "y1": 0.24,
-          "x2": 0.38,
-          "y2": 0.24,
-          "color": "coral"
-        },
-        {
-          "type": "circle",
-          "id": "gp1",
-          "x": 0.18,
-          "y": 0.38,
-          "r": 0.032,
-          "color": "blue",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "gp2",
-          "x": 0.3,
-          "y": 0.54,
-          "r": 0.032,
-          "color": "blue",
-          "animated": true
-        },
-        {
-          "type": "arrow",
-          "id": "pr_go",
-          "x1": 0.42,
-          "y1": 0.42,
-          "x2": 0.56,
-          "y2": 0.42,
-          "color": "coral",
-          "animated": true
-        },
-        {
-          "type": "box",
-          "id": "c_comp",
-          "x": 0.6,
-          "y": 0.16,
-          "w": 0.28,
-          "h": 0.52,
-          "color": "teal"
-        },
-        {
-          "type": "line",
-          "id": "p_bot",
-          "x1": 0.6,
-          "y1": 0.48,
-          "x2": 0.88,
-          "y2": 0.48,
-          "color": "red"
-        },
-        {
-          "type": "arrow",
-          "id": "p_push",
-          "x1": 0.74,
-          "y1": 0.2,
-          "x2": 0.74,
-          "y2": 0.45,
-          "color": "red",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "lp1",
-          "x": 0.68,
-          "y": 0.59,
-          "r": 0.032,
-          "color": "teal"
-        },
-        {
-          "type": "circle",
-          "id": "lp2",
-          "x": 0.8,
-          "y": 0.59,
-          "r": 0.032,
-          "color": "teal"
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "दाब ↑ + ताप ↓ = द्रव   |   1 atm = 1.01 × 10⁵ Pa",
-          "color": "coral",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "शुष्क बर्फ़ (ठोस CO₂): 1 atm दाब पर सीधे गैस में बदलती है",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_01_t6",
-      "diagramType": "evaporation",
-      "bgTint": "amber",
-      "shapes": [
-        {
-          "type": "box",
-          "id": "surf_b",
-          "x": 0.14,
-          "y": 0.5,
-          "w": 0.72,
-          "h": 0.18,
-          "color": "blue"
-        },
-        {
-          "type": "arrow",
-          "id": "ev_a1",
-          "x1": 0.26,
-          "y1": 0.48,
-          "x2": 0.26,
-          "y2": 0.16,
-          "color": "amber",
-          "animated": true
-        },
-        {
-          "type": "arrow",
-          "id": "ev_a2",
-          "x1": 0.44,
-          "y1": 0.48,
-          "x2": 0.44,
-          "y2": 0.14,
-          "color": "coral",
-          "animated": true
-        },
-        {
-          "type": "arrow",
-          "id": "ev_a3",
-          "x1": 0.62,
-          "y1": 0.48,
-          "x2": 0.62,
-          "y2": 0.16,
-          "color": "amber",
-          "animated": true
-        },
-        {
-          "type": "arrow",
-          "id": "ev_a4",
-          "x1": 0.78,
-          "y1": 0.48,
-          "x2": 0.78,
-          "y2": 0.14,
-          "color": "coral",
-          "animated": true
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "सतह क्षेत्र ↑  तापमान ↑  हवा ↑  आर्द्रता ↓  ⇒  वाष्पीकरण ↑",
-          "color": "amber",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "क्वथनांक से कम ताप पर वाष्पीकरण → ऊष्मा सोखकर शीतलता",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_02_t1",
-      "diagramType": "mixture",
-      "bgTint": "green",
-      "shapes": [
-        {
-          "type": "box",
-          "id": "m_homo",
-          "x": 0.08,
-          "y": 0.16,
-          "w": 0.36,
-          "h": 0.5,
-          "color": "teal"
-        },
-        {
-          "type": "circle",
-          "id": "hm1",
-          "x": 0.18,
-          "y": 0.3,
-          "r": 0.032,
-          "color": "teal"
-        },
-        {
-          "type": "circle",
-          "id": "hm2",
-          "x": 0.34,
-          "y": 0.3,
-          "r": 0.032,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "hm3",
-          "x": 0.18,
-          "y": 0.52,
-          "r": 0.032,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "hm4",
-          "x": 0.34,
-          "y": 0.52,
-          "r": 0.032,
-          "color": "teal"
-        },
-        {
-          "type": "box",
-          "id": "m_het",
-          "x": 0.56,
-          "y": 0.16,
-          "w": 0.36,
-          "h": 0.5,
-          "color": "coral"
-        },
-        {
-          "type": "box",
-          "id": "lay_top",
-          "x": 0.58,
-          "y": 0.19,
-          "w": 0.32,
-          "h": 0.18,
-          "color": "amber"
-        },
-        {
-          "type": "box",
-          "id": "lay_bot",
-          "x": 0.58,
-          "y": 0.39,
-          "w": 0.32,
-          "h": 0.24,
-          "color": "blue"
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "समांगी मिश्रण (एकसमान बनावट)  vs  विषमांगी (अलग परतें)",
-          "color": "green",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "वैज्ञानिक शुद्ध पदार्थ: एक ही प्रकार के रासायनिक कण",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_02_t2",
-      "diagramType": "solution",
-      "bgTint": "blue",
-      "shapes": [
-        {
-          "type": "circle",
-          "id": "solute_c",
-          "x": 0.2,
-          "y": 0.38,
-          "r": 0.075,
-          "color": "amber",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "solvent_c",
-          "x": 0.45,
-          "y": 0.38,
-          "r": 0.125,
-          "color": "blue"
-        },
-        {
-          "type": "arrow",
-          "id": "sol_arr",
-          "x1": 0.6,
-          "y1": 0.38,
-          "x2": 0.7,
-          "y2": 0.38,
-          "color": "teal",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "sol_c",
-          "x": 0.82,
-          "y": 0.38,
-          "r": 0.135,
-          "color": "teal"
-        },
-        {
-          "type": "circle",
-          "id": "sd1",
-          "x": 0.79,
-          "y": 0.35,
-          "r": 0.022,
-          "color": "amber"
-        },
-        {
-          "type": "circle",
-          "id": "sd2",
-          "x": 0.85,
-          "y": 0.42,
-          "r": 0.022,
-          "color": "amber"
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "विलेय + विलायक = समांगी विलयन   (कण व्यास < 1 nm)",
-          "color": "blue",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "स्थायी • प्रकाश नहीं फैलाता • छानने से अलग नहीं होता",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_02_t3",
-      "diagramType": "concentration",
-      "bgTint": "amber",
-      "shapes": [
-        {
-          "type": "flow",
-          "id": "dil_bar",
-          "x": 0.1,
-          "y": 0.22,
-          "w": 0.8,
-          "h": 0.14,
-          "color": "teal",
-          "animated": true
-        },
-        {
-          "type": "flow",
-          "id": "conc_bar",
-          "x": 0.1,
-          "y": 0.44,
-          "w": 0.8,
-          "h": 0.14,
-          "color": "coral",
-          "animated": true
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "द्रव्यमान प्रतिशत = (विलेय का द्रव्यमान ÷ विलयन का द्रव्यमान) × 100",
-          "color": "amber",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "तनु (Dilute) • सांद्र (Concentrated) • संतृप्त विलयन",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_02_t4",
-      "diagramType": "suspension",
-      "bgTint": "coral",
-      "shapes": [
-        {
-          "type": "box",
-          "id": "susp_j1",
+          "id": "bio9_05_t1_b1",
           "x": 0.12,
-          "y": 0.16,
-          "w": 0.3,
-          "h": 0.52,
-          "color": "amber"
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "blue"
         },
         {
           "type": "circle",
-          "id": "sp1",
-          "x": 0.2,
-          "y": 0.28,
-          "r": 0.04,
-          "color": "coral",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "sp2",
-          "x": 0.33,
-          "y": 0.38,
-          "r": 0.04,
-          "color": "coral",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "sp3",
+          "id": "bio9_05_t1_c1",
           "x": 0.24,
-          "y": 0.5,
-          "r": 0.04,
-          "color": "coral",
-          "animated": true
-        },
-        {
-          "type": "arrow",
-          "id": "set_a",
-          "x1": 0.45,
-          "y1": 0.42,
-          "x2": 0.55,
-          "y2": 0.42,
-          "color": "coral",
-          "animated": true
-        },
-        {
-          "type": "box",
-          "id": "susp_j2",
-          "x": 0.58,
-          "y": 0.16,
-          "w": 0.3,
-          "h": 0.52,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "sb1",
-          "x": 0.65,
-          "y": 0.62,
-          "r": 0.038,
-          "color": "coral"
-        },
-        {
-          "type": "circle",
-          "id": "sb2",
-          "x": 0.74,
-          "y": 0.62,
-          "r": 0.038,
-          "color": "coral"
-        },
-        {
-          "type": "circle",
-          "id": "sb3",
-          "x": 0.82,
-          "y": 0.62,
-          "r": 0.038,
-          "color": "coral"
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "निलंबन = विषमांगी व अस्थायी (कण तली में बैठ जाते हैं)",
-          "color": "coral",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "कण आँखों से दिखते हैं • छानन विधि से अलग हो सकते हैं",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_02_t5",
-      "diagramType": "tyndall",
-      "bgTint": "purple",
-      "shapes": [
-        {
-          "type": "box",
-          "id": "lamp_b",
-          "x": 0.06,
-          "y": 0.34,
-          "w": 0.14,
-          "h": 0.18,
-          "color": "amber"
-        },
-        {
-          "type": "box",
-          "id": "real_s",
-          "x": 0.28,
-          "y": 0.16,
-          "w": 0.24,
-          "h": 0.5,
-          "color": "blue"
-        },
-        {
-          "type": "box",
-          "id": "coll_s",
-          "x": 0.6,
-          "y": 0.16,
-          "w": 0.3,
-          "h": 0.5,
-          "color": "purple"
-        },
-        {
-          "type": "arrow",
-          "id": "ray_a",
-          "x1": 0.2,
-          "y1": 0.43,
-          "x2": 0.92,
-          "y2": 0.43,
-          "color": "amber",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "sc_1",
-          "x": 0.68,
-          "y": 0.43,
-          "r": 0.032,
-          "color": "amber",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "sc_2",
-          "x": 0.77,
-          "y": 0.43,
-          "r": 0.032,
-          "color": "amber",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "sc_3",
-          "x": 0.85,
-          "y": 0.43,
-          "r": 0.032,
-          "color": "amber",
-          "animated": true
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "टिन्डल प्रभाव: कोलाइडल कण प्रकाश की किरण को फैलाते हैं",
-          "color": "purple",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "कोलाइड विषमांगी व स्थायी • अपकेंद्रीकरण से पृथक्करण",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_02_t6",
-      "diagramType": "reaction",
-      "bgTint": "pink",
-      "shapes": [
-        {
-          "type": "circle",
-          "id": "ch_ice",
-          "x": 0.14,
           "y": 0.36,
-          "r": 0.075,
-          "color": "blue"
-        },
-        {
-          "type": "arrow",
-          "id": "ch_a1",
-          "x1": 0.23,
-          "y1": 0.36,
-          "x2": 0.33,
-          "y2": 0.36,
-          "color": "blue",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "ch_wat",
-          "x": 0.41,
-          "y": 0.36,
-          "r": 0.075,
-          "color": "teal"
-        },
-        {
-          "type": "line",
-          "id": "ch_div",
-          "x1": 0.51,
-          "y1": 0.14,
-          "x2": 0.51,
-          "y2": 0.6,
-          "color": "gray"
-        },
-        {
-          "type": "circle",
-          "id": "ch_reac",
-          "x": 0.62,
-          "y": 0.36,
-          "r": 0.075,
-          "color": "amber"
-        },
-        {
-          "type": "arrow",
-          "id": "ch_a2",
-          "x1": 0.71,
-          "y1": 0.36,
-          "x2": 0.79,
-          "y2": 0.36,
-          "color": "red",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "ch_prod",
-          "x": 0.87,
-          "y": 0.36,
-          "r": 0.085,
-          "color": "red",
-          "animated": true
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "भौतिक परिवर्तन (रूप/अवस्था)  |  रासायनिक परिवर्तन (नया पदार्थ)",
-          "color": "pink",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "मोमबत्ती जलने में भौतिक और रासायनिक दोनों परिवर्तन",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_02_t7",
-      "diagramType": "compound",
-      "bgTint": "teal",
-      "shapes": [
-        {
-          "type": "circle",
-          "id": "el_fe",
-          "x": 0.18,
-          "y": 0.38,
-          "r": 0.085,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "el_s",
-          "x": 0.42,
-          "y": 0.38,
-          "r": 0.085,
-          "color": "amber"
-        },
-        {
-          "type": "arrow",
-          "id": "el_heat",
-          "x1": 0.53,
-          "y1": 0.38,
-          "x2": 0.66,
-          "y2": 0.38,
-          "color": "red",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "cmp_fes",
-          "x": 0.8,
-          "y": 0.38,
-          "r": 0.125,
-          "color": "teal",
-          "animated": true
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "तत्व (धातु, अधातु, उपधातु)  +  निश्चित अनुपात  ⇒  यौगिक",
-          "color": "teal",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "यौगिक के गुण अपने घटक तत्वों से बिल्कुल भिन्न होते हैं",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_03_t1",
-      "diagramType": "conservation",
-      "bgTint": "green",
-      "shapes": [
-        {
-          "type": "box",
-          "id": "mass_r",
-          "x": 0.1,
-          "y": 0.22,
-          "w": 0.28,
-          "h": 0.34,
-          "color": "blue"
-        },
-        {
-          "type": "line",
-          "id": "bal_b",
-          "x1": 0.24,
-          "y1": 0.6,
-          "x2": 0.76,
-          "y2": 0.6,
-          "color": "green"
-        },
-        {
-          "type": "line",
-          "id": "bal_p",
-          "x1": 0.5,
-          "y1": 0.6,
-          "x2": 0.5,
-          "y2": 0.72,
-          "color": "gray"
-        },
-        {
-          "type": "arrow",
-          "id": "mass_a",
-          "x1": 0.41,
-          "y1": 0.39,
-          "x2": 0.59,
-          "y2": 0.39,
-          "color": "green",
-          "animated": true
-        },
-        {
-          "type": "box",
-          "id": "mass_p",
-          "x": 0.62,
-          "y": 0.22,
-          "w": 0.28,
-          "h": 0.34,
-          "color": "teal"
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "अभिकारकों का कुल द्रव्यमान = उत्पादों का कुल द्रव्यमान",
-          "color": "green",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "लवाइजिए का नियम: द्रव्यमान न बनता है, न नष्ट होता है",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_03_t2",
-      "diagramType": "proportions",
-      "bgTint": "blue",
-      "shapes": [
-        {
-          "type": "circle",
-          "id": "pr_h1",
-          "x": 0.22,
-          "y": 0.38,
-          "r": 0.055,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "pr_o",
-          "x": 0.44,
-          "y": 0.38,
-          "r": 0.135,
-          "color": "coral"
-        },
-        {
-          "type": "circle",
-          "id": "pr_h2",
-          "x": 0.66,
-          "y": 0.38,
-          "r": 0.055,
-          "color": "blue"
-        },
-        {
-          "type": "ruler",
-          "id": "pr_r",
-          "x1": 0.16,
-          "y1": 0.58,
-          "x2": 0.72,
-          "y2": 0.58,
-          "color": "blue"
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "जल में H : O = 1 : 8   |   अमोनिया में N : H = 14 : 3",
-          "color": "blue",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "प्राउस्ट: शुद्ध यौगिक में तत्व सदैव निश्चित द्रव्यमान अनुपात में",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_03_t3",
-      "diagramType": "atom",
-      "bgTint": "purple",
-      "shapes": [
-        {
-          "type": "circle",
-          "id": "dl_a1",
-          "x": 0.22,
-          "y": 0.38,
-          "r": 0.085,
-          "color": "purple"
-        },
-        {
-          "type": "circle",
-          "id": "dl_a2",
-          "x": 0.42,
-          "y": 0.38,
-          "r": 0.085,
-          "color": "purple"
-        },
-        {
-          "type": "circle",
-          "id": "dl_b1",
-          "x": 0.68,
-          "y": 0.38,
-          "r": 0.115,
-          "color": "teal"
-        },
-        {
-          "type": "circle",
-          "id": "dl_b2",
-          "x": 0.85,
-          "y": 0.38,
-          "r": 0.068,
-          "color": "amber"
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "डाल्टन (1808): सभी द्रव्य सूक्ष्म परमाणुओं से बने हैं",
-          "color": "purple",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "समान तत्व के परमाणु समान • यौगिक में सरल पूर्ण संख्या अनुपात",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_03_t4",
-      "diagramType": "atomsize",
-      "bgTint": "teal",
-      "shapes": [
-        {
-          "type": "circle",
-          "id": "sz_h",
-          "x": 0.2,
-          "y": 0.4,
-          "r": 0.03,
-          "color": "coral",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "sz_w",
-          "x": 0.46,
-          "y": 0.4,
-          "r": 0.068,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "sz_s",
-          "x": 0.76,
-          "y": 0.4,
-          "r": 0.145,
-          "color": "amber"
-        },
-        {
-          "type": "ruler",
-          "id": "sz_r",
-          "x1": 0.14,
-          "y1": 0.62,
-          "x2": 0.88,
-          "y2": 0.62,
-          "color": "teal"
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "परमाणु त्रिज्या नैनोमीटर (nm) में:   1 nm = 10⁻⁹ m",
-          "color": "teal",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "H परमाणु ~10⁻¹⁰ m • जल अणु ~10⁻⁹ m • रेत कण ~10⁻⁴ m",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_03_t5",
-      "diagramType": "symbols",
-      "bgTint": "blue",
-      "shapes": [
-        {
-          "type": "box",
-          "id": "sym_b1",
-          "x": 0.08,
-          "y": 0.22,
-          "w": 0.24,
-          "h": 0.34,
-          "color": "blue"
-        },
-        {
-          "type": "box",
-          "id": "sym_b2",
-          "x": 0.38,
-          "y": 0.22,
-          "w": 0.24,
-          "h": 0.34,
-          "color": "teal"
-        },
-        {
-          "type": "box",
-          "id": "sym_b3",
-          "x": 0.68,
-          "y": 0.22,
-          "w": 0.24,
-          "h": 0.34,
-          "color": "coral"
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "Fe (फेरम)   •   Na (नैट्रियम)   •   K (केलियम)   •   IUPAC",
-          "color": "blue",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "पहला अक्षर Capital, दूसरा small (जैसे Al, Co)",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_03_t6",
-      "diagramType": "atomicmass",
-      "bgTint": "green",
-      "shapes": [
-        {
-          "type": "circle",
-          "id": "am_c12",
-          "x": 0.3,
-          "y": 0.38,
-          "r": 0.155,
-          "color": "green"
-        },
-        {
-          "type": "circle",
-          "id": "am_sl",
-          "x": 0.36,
-          "y": 0.32,
-          "r": 0.048,
-          "color": "coral",
-          "animated": true
-        },
-        {
-          "type": "arrow",
-          "id": "am_ar",
-          "x1": 0.48,
-          "y1": 0.38,
-          "x2": 0.62,
-          "y2": 0.38,
-          "color": "green",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "am_1u",
-          "x": 0.74,
-          "y": 0.38,
-          "r": 0.058,
-          "color": "amber"
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "1 u = कार्बन-12 परमाणु के द्रव्यमान का 1/12 भाग (1961)",
-          "color": "green",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "H = 1 u • C = 12 u • N = 14 u • O = 16 u • Cl = 35.5 u",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_03_t7",
-      "diagramType": "molecule",
-      "bgTint": "teal",
-      "shapes": [
-        {
-          "type": "circle",
-          "id": "mol_1",
-          "x": 0.16,
-          "y": 0.38,
-          "r": 0.068,
-          "color": "purple"
-        },
-        {
-          "type": "circle",
-          "id": "mol_2a",
-          "x": 0.38,
-          "y": 0.38,
-          "r": 0.068,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "mol_2b",
-          "x": 0.48,
-          "y": 0.38,
-          "r": 0.068,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "mol_3a",
-          "x": 0.72,
-          "y": 0.32,
-          "r": 0.062,
-          "color": "teal"
-        },
-        {
-          "type": "circle",
-          "id": "mol_3b",
-          "x": 0.83,
-          "y": 0.32,
-          "r": 0.062,
-          "color": "teal"
-        },
-        {
-          "type": "circle",
-          "id": "mol_3c",
-          "x": 0.775,
-          "y": 0.44,
-          "r": 0.062,
-          "color": "teal"
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "He एकपरमाणुक  •  O₂ द्विपरमाणुक  •  O₃ ओज़ोन (3)  •  S₈",
-          "color": "teal",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "अणु में परमाणुओं की संख्या = परमाणुकता (Atomicity)",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_03_t8",
-      "diagramType": "ions",
-      "bgTint": "coral",
-      "shapes": [
-        {
-          "type": "circle",
-          "id": "ion_cat",
-          "x": 0.3,
-          "y": 0.38,
-          "r": 0.115,
-          "color": "coral",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "ion_an",
-          "x": 0.7,
-          "y": 0.38,
-          "r": 0.135,
-          "color": "blue",
-          "animated": true
-        },
-        {
-          "type": "arrow",
-          "id": "ion_a1",
-          "x1": 0.44,
-          "y1": 0.34,
-          "x2": 0.54,
-          "y2": 0.34,
-          "color": "teal",
-          "animated": true
-        },
-        {
-          "type": "arrow",
-          "id": "ion_a2",
-          "x1": 0.54,
-          "y1": 0.42,
-          "x2": 0.44,
-          "y2": 0.42,
-          "color": "teal",
-          "animated": true
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "धनायन (Na⁺, NH₄⁺)  +  ऋणायन (Cl⁻, SO₄²⁻, CO₃²⁻)",
-          "color": "coral",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "आवेशित परमाणु या बहुपरमाणुक समूह = आयन",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_03_t9",
-      "diagramType": "crisscross",
-      "bgTint": "purple",
-      "shapes": [
-        {
-          "type": "circle",
-          "id": "cc_al",
-          "x": 0.24,
-          "y": 0.26,
-          "r": 0.075,
-          "color": "coral"
-        },
-        {
-          "type": "circle",
-          "id": "cc_o",
-          "x": 0.52,
-          "y": 0.26,
-          "r": 0.075,
-          "color": "blue"
-        },
-        {
-          "type": "arrow",
-          "id": "cc_x1",
-          "x1": 0.28,
-          "y1": 0.32,
-          "x2": 0.48,
-          "y2": 0.52,
-          "color": "purple",
-          "animated": true
-        },
-        {
-          "type": "arrow",
-          "id": "cc_x2",
-          "x1": 0.48,
-          "y1": 0.32,
-          "x2": 0.28,
-          "y2": 0.52,
-          "color": "teal",
-          "animated": true
-        },
-        {
-          "type": "box",
-          "id": "cc_out",
-          "x": 0.66,
-          "y": 0.26,
-          "w": 0.24,
-          "h": 0.26,
-          "color": "teal"
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "Al³⁺  ×  O²⁻  ──▶  Al₂O₃   |   Mg²⁺ + Cl⁻ ──▶ MgCl₂",
-          "color": "purple",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "क्रॉस-ओवर विधि: संयोजकता/आवेश को तिरछा नीचे लिखना",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_03_t10",
-      "diagramType": "molecularmass",
-      "bgTint": "blue",
-      "shapes": [
-        {
-          "type": "circle",
-          "id": "mm_h1",
-          "x": 0.2,
-          "y": 0.38,
-          "r": 0.055,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "mm_h2",
-          "x": 0.34,
-          "y": 0.38,
-          "r": 0.055,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "mm_o",
-          "x": 0.52,
-          "y": 0.38,
-          "r": 0.105,
-          "color": "coral"
-        },
-        {
-          "type": "arrow",
-          "id": "mm_arr",
-          "x1": 0.65,
-          "y1": 0.38,
-          "x2": 0.76,
-          "y2": 0.38,
-          "color": "teal",
-          "animated": true
-        },
-        {
-          "type": "box",
-          "id": "mm_box",
-          "x": 0.78,
-          "y": 0.26,
-          "w": 0.16,
-          "h": 0.24,
-          "color": "teal"
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "H₂O = 2(1)+16 = 18 u   |   NaCl = 58.5 u   |   HNO₃ = 63 u",
-          "color": "blue",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "आण्विक / सूत्र इकाई द्रव्यमान = संघटक परमाणुओं का योग",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_04_t1",
-      "diagramType": "spark",
-      "bgTint": "amber",
-      "shapes": [
-        {
-          "type": "circle",
-          "id": "cp_p",
-          "x": 0.28,
-          "y": 0.38,
-          "r": 0.115,
-          "color": "coral",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "cp_e",
-          "x": 0.72,
-          "y": 0.38,
           "r": 0.06,
           "color": "blue",
           "animated": true
         },
         {
           "type": "arrow",
-          "id": "cp_a",
-          "x1": 0.61,
-          "y1": 0.38,
-          "x2": 0.43,
-          "y2": 0.38,
-          "color": "amber",
-          "animated": true
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "इलेक्ट्रॉन e⁻ (−1, टॉमसन)   |   प्रोटॉन p⁺ (+1, गोल्डस्टीन 1886)",
-          "color": "amber",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "प्रोटॉन का द्रव्यमान इलेक्ट्रॉन से ~2000 गुना अधिक",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_04_t2",
-      "diagramType": "thomson",
-      "bgTint": "pink",
-      "shapes": [
-        {
-          "type": "circle",
-          "id": "th_sph",
-          "x": 0.5,
-          "y": 0.38,
-          "r": 0.24,
-          "color": "coral"
-        },
-        {
-          "type": "circle",
-          "id": "th_e1",
-          "x": 0.42,
-          "y": 0.3,
-          "r": 0.032,
-          "color": "blue",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "th_e2",
-          "x": 0.58,
-          "y": 0.3,
-          "r": 0.032,
-          "color": "blue",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "th_e3",
-          "x": 0.5,
-          "y": 0.4,
-          "r": 0.032,
-          "color": "blue",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "th_e4",
-          "x": 0.43,
-          "y": 0.48,
-          "r": 0.032,
-          "color": "blue",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "th_e5",
-          "x": 0.57,
-          "y": 0.48,
-          "r": 0.032,
-          "color": "blue",
-          "animated": true
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "टॉमसन मॉडल: धनावेशित गोले में धँसे इलेक्ट्रॉन (उदासीन परमाणु)",
-          "color": "pink",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "तरबूज़ / क्रिसमस केक मॉडल (पहला परमाणु मॉडल)",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_04_t3",
-      "diagramType": "rutherford",
-      "bgTint": "amber",
-      "shapes": [
-        {
-          "type": "circle",
-          "id": "rf_rng",
-          "x": 0.56,
-          "y": 0.38,
-          "r": 0.24,
-          "color": "amber",
-          "strokeOnly": true
-        },
-        {
-          "type": "circle",
-          "id": "rf_nuc",
-          "x": 0.56,
-          "y": 0.38,
-          "r": 0.05,
-          "color": "red",
-          "animated": true
-        },
-        {
-          "type": "arrow",
-          "id": "rf_a1",
-          "x1": 0.12,
-          "y1": 0.22,
-          "x2": 0.88,
-          "y2": 0.22,
+          "id": "bio9_05_t1_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
           "color": "teal",
           "animated": true
         },
         {
-          "type": "arrow",
-          "id": "rf_a2",
-          "x1": 0.12,
-          "y1": 0.34,
-          "x2": 0.84,
-          "y2": 0.14,
-          "color": "blue",
-          "animated": true
-        },
-        {
-          "type": "arrow",
-          "id": "rf_a3",
-          "x1": 0.12,
-          "y1": 0.38,
-          "x2": 0.48,
-          "y2": 0.38,
-          "color": "red",
-          "animated": true
-        },
-        {
-          "type": "arrow",
-          "id": "rf_a4",
-          "x1": 0.12,
-          "y1": 0.54,
-          "x2": 0.88,
-          "y2": 0.54,
+          "type": "circle",
+          "id": "bio9_05_t1_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
           "color": "teal",
           "animated": true
         },
         {
+          "type": "circle",
+          "id": "bio9_05_t1_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "green"
+        },
+        {
           "type": "formula",
-          "id": "f1",
-          "text": "अल्फ़ा-कण प्रकीर्णन: नाभिक की खोज (12,000 में ~1 वापस)",
-          "color": "amber",
+          "id": "bio9_05_t1_f1",
+          "text": "कोशिका की खोज",
+          "color": "blue",
           "size": "small"
         }
       ],
       "arrows": [],
       "labels": [
         {
-          "text": "अधिकांश भाग खाली • द्रव्यमान व धन आवेश केंद्र के नाभिक में",
+          "text": "कोशिका की खोज रॉबर्ट हुक ने 1665 में की।",
           "x": 0.5,
           "y": 0.92,
           "align": "center",
@@ -2007,199 +72,205 @@
       ]
     },
     {
-      "conceptId": "chem9_04_t4",
-      "diagramType": "bohr",
+      "conceptId": "bio9_05_t2",
+      "diagramType": "unicellular_multicellular",
       "bgTint": "purple",
       "shapes": [
         {
+          "type": "box",
+          "id": "bio9_05_t2_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "purple"
+        },
+        {
           "type": "circle",
-          "id": "bh_nuc",
+          "id": "bio9_05_t2_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "purple",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_05_t2_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "amber",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t2_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "amber",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t2_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "coral"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_05_t2_f1",
+          "text": "एककोशिक और बहुकोशिक जीव",
+          "color": "purple",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "कोशिका जीवन की मूलभूत इकाई है।",
           "x": 0.5,
-          "y": 0.4,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_05_t3",
+      "diagramType": "cell_shapes",
+      "bgTint": "teal",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_05_t3_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "teal"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t3_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "teal",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_05_t3_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "green",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t3_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "green",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t3_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "pink"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_05_t3_f1",
+          "text": "कोशिका का आकार और कार्य",
+          "color": "teal",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "कोशिका की आकृति उसके कार्य के अनुसार होती है।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_05_t4",
+      "diagramType": "cell_structure",
+      "bgTint": "amber",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_05_t4_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "amber"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t4_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "amber",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_05_t4_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "coral",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t4_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "coral",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t4_c3",
+          "x": 0.82,
+          "y": 0.42,
           "r": 0.055,
           "color": "red"
         },
         {
-          "type": "orbit",
-          "id": "bh_k",
-          "x": 0.5,
-          "y": 0.4,
-          "r": 0.13,
-          "color": "blue",
-          "speed": 1.2,
-          "phaseOffset": 0.0
-        },
-        {
-          "type": "orbit",
-          "id": "bh_l",
-          "x": 0.5,
-          "y": 0.4,
-          "r": 0.22,
-          "color": "teal",
-          "speed": 1.8,
-          "phaseOffset": 1.5
-        },
-        {
-          "type": "orbit",
-          "id": "bh_m",
-          "x": 0.5,
-          "y": 0.4,
-          "r": 0.3,
-          "color": "purple",
-          "speed": 2.4,
-          "phaseOffset": 3.1
-        },
-        {
           "type": "formula",
-          "id": "f1",
-          "text": "नील्स बोर (1922): विविक्त ऊर्जा-स्तर K, L, M, N (n = 1, 2, 3, 4)",
-          "color": "purple",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "निश्चित कक्षाओं में घूमते इलेक्ट्रॉन ऊर्जा विकिरित नहीं करते",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_04_t5",
-      "diagramType": "nucleus",
-      "bgTint": "teal",
-      "shapes": [
-        {
-          "type": "circle",
-          "id": "nt_ring",
-          "x": 0.5,
-          "y": 0.38,
-          "r": 0.2,
-          "color": "teal",
-          "strokeOnly": true
-        },
-        {
-          "type": "circle",
-          "id": "nt_p1",
-          "x": 0.45,
-          "y": 0.34,
-          "r": 0.06,
-          "color": "coral"
-        },
-        {
-          "type": "circle",
-          "id": "nt_p2",
-          "x": 0.55,
-          "y": 0.42,
-          "r": 0.06,
-          "color": "coral"
-        },
-        {
-          "type": "circle",
-          "id": "nt_n1",
-          "x": 0.55,
-          "y": 0.34,
-          "r": 0.06,
-          "color": "blue",
-          "animated": true
-        },
-        {
-          "type": "circle",
-          "id": "nt_n2",
-          "x": 0.45,
-          "y": 0.42,
-          "r": 0.06,
-          "color": "blue",
-          "animated": true
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "न्यूट्रॉन (n, चैडविक 1932): अनावेशित • द्रव्यमान ≈ प्रोटॉन",
-          "color": "teal",
-          "size": "small"
-        }
-      ],
-      "arrows": [],
-      "labels": [
-        {
-          "text": "नाभिक में प्रोटॉन + न्यूट्रॉन (साधारण H में न्यूट्रॉन नहीं)",
-          "x": 0.5,
-          "y": 0.92,
-          "align": "center",
-          "size": "small"
-        }
-      ]
-    },
-    {
-      "conceptId": "chem9_04_t6",
-      "diagramType": "shells",
-      "bgTint": "blue",
-      "shapes": [
-        {
-          "type": "circle",
-          "id": "sh_nuc",
-          "x": 0.5,
-          "y": 0.4,
-          "r": 0.055,
-          "color": "coral"
-        },
-        {
-          "type": "orbit",
-          "id": "sh_k1",
-          "x": 0.5,
-          "y": 0.4,
-          "r": 0.12,
-          "color": "blue",
-          "speed": 1.0,
-          "phaseOffset": 0.0
-        },
-        {
-          "type": "orbit",
-          "id": "sh_k2",
-          "x": 0.5,
-          "y": 0.4,
-          "r": 0.12,
-          "color": "blue",
-          "speed": 1.0,
-          "phaseOffset": 3.14
-        },
-        {
-          "type": "orbit",
-          "id": "sh_l",
-          "x": 0.5,
-          "y": 0.4,
-          "r": 0.21,
-          "color": "teal",
-          "speed": 1.6,
-          "phaseOffset": 0.9
-        },
-        {
-          "type": "orbit",
-          "id": "sh_m",
-          "x": 0.5,
-          "y": 0.4,
-          "r": 0.29,
+          "id": "bio9_05_t4_f1",
+          "text": "कोशिका की संरचना",
           "color": "amber",
-          "speed": 2.2,
-          "phaseOffset": 2.2
-        },
-        {
-          "type": "formula",
-          "id": "f1",
-          "text": "अधिकतम इलेक्ट्रॉन = 2n² (K=2, L=8, M=18)  |  Na = 2, 8, 1",
-          "color": "blue",
           "size": "small"
         }
       ],
       "arrows": [],
       "labels": [
         {
-          "text": "बोर-बरी नियम: भीतरी कोश भरने के बाद अगला कोश भरता है",
+          "text": "कोशिका के तीन भाग: प्लैज़्मा झिल्ली, केंद्रक, कोशिकाद्रव्य।",
           "x": 0.5,
           "y": 0.92,
           "align": "center",
@@ -2208,40 +279,59 @@
       ]
     },
     {
-      "conceptId": "chem9_04_t7",
-      "diagramType": "valency",
+      "conceptId": "bio9_05_t5",
+      "diagramType": "plasma_membrane_diffusion",
       "bgTint": "green",
       "shapes": [
         {
-          "type": "circle",
-          "id": "vl_na",
-          "x": 0.28,
-          "y": 0.38,
-          "r": 0.12,
-          "color": "coral"
+          "type": "box",
+          "id": "bio9_05_t5_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "green"
         },
         {
-          "type": "arrow",
-          "id": "vl_tr",
-          "x1": 0.41,
-          "y1": 0.38,
-          "x2": 0.57,
-          "y2": 0.38,
+          "type": "circle",
+          "id": "bio9_05_t5_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
           "color": "green",
           "animated": true
         },
         {
+          "type": "arrow",
+          "id": "bio9_05_t5_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "pink",
+          "animated": true
+        },
+        {
           "type": "circle",
-          "id": "vl_cl",
-          "x": 0.72,
-          "y": 0.38,
-          "r": 0.14,
+          "id": "bio9_05_t5_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "pink",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t5_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
           "color": "blue"
         },
         {
           "type": "formula",
-          "id": "f1",
-          "text": "अष्टक (8 e⁻) हेतु साझा/त्याग/ग्रहण इलेक्ट्रॉन = संयोजकता",
+          "id": "bio9_05_t5_f1",
+          "text": "प्लैज़्मा झिल्ली और विसरण",
           "color": "green",
           "size": "small"
         }
@@ -2249,7 +339,7 @@
       "arrows": [],
       "labels": [
         {
-          "text": "Na (2,8,1) → 1  |  Mg (2,8,2) → 2  |  Cl (2,8,7) → 1",
+          "text": "प्लैज़्मा झिल्ली कोशिका की सबसे बाहरी परत है।",
           "x": 0.5,
           "y": 0.92,
           "align": "center",
@@ -2258,39 +348,335 @@
       ]
     },
     {
-      "conceptId": "chem9_04_t8",
-      "diagramType": "atomicnumber",
+      "conceptId": "bio9_05_t6",
+      "diagramType": "osmosis",
+      "bgTint": "coral",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_05_t6_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "coral"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t6_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "coral",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_05_t6_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "red",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t6_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "red",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t6_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "purple"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_05_t6_f1",
+          "text": "परासरण",
+          "color": "coral",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "परासरण जल की वह गति है जो वर्णात्मक पारगम्य झिल्ली से होती है।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_05_t7",
+      "diagramType": "cell_wall_plasmolysis",
+      "bgTint": "pink",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_05_t7_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "pink"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t7_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "pink",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_05_t7_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "blue",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t7_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "blue",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t7_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "teal"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_05_t7_f1",
+          "text": "कोशिका भित्ति",
+          "color": "pink",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "कोशिका भित्ति पादप कोशिकाओं में होती है।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_05_t8",
+      "diagramType": "nucleus",
+      "bgTint": "red",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_05_t8_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "red"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t8_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "red",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_05_t8_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "purple",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t8_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "purple",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t8_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "amber"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_05_t8_f1",
+          "text": "केंद्रक",
+          "color": "red",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "केंद्रक कोशिका के क्रियाकलापों को निर्देशित करता है।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_05_t9",
+      "diagramType": "prokaryote_eukaryote",
+      "bgTint": "blue",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_05_t9_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "blue"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t9_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "blue",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_05_t9_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "teal",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t9_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "teal",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t9_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "green"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_05_t9_f1",
+          "text": "प्रोकैरियोट और यूकैरियोट",
+          "color": "blue",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "प्रोकैरियोट में केंद्रक झिल्ली नहीं होती।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_05_t10",
+      "diagramType": "cytoplasm",
       "bgTint": "purple",
       "shapes": [
         {
           "type": "box",
-          "id": "an_card",
-          "x": 0.32,
-          "y": 0.16,
-          "w": 0.36,
-          "h": 0.44,
+          "id": "bio9_05_t10_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
           "color": "purple"
         },
         {
           "type": "circle",
-          "id": "an_p",
-          "x": 0.43,
-          "y": 0.38,
-          "r": 0.05,
-          "color": "coral"
+          "id": "bio9_05_t10_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "purple",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_05_t10_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "amber",
+          "animated": true
         },
         {
           "type": "circle",
-          "id": "an_n",
-          "x": 0.57,
-          "y": 0.38,
-          "r": 0.05,
-          "color": "teal"
+          "id": "bio9_05_t10_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "amber",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t10_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "coral"
         },
         {
           "type": "formula",
-          "id": "f1",
-          "text": "परमाणु संख्या (Z) = प्रोटॉन   |   द्रव्यमान संख्या (A) = p + n",
+          "id": "bio9_05_t10_f1",
+          "text": "कोशिकाद्रव्य",
           "color": "purple",
           "size": "small"
         }
@@ -2298,7 +684,7 @@
       "arrows": [],
       "labels": [
         {
-          "text": "तत्व की पहचान Z से • न्यूट्रॉन = A − Z (उदाहरण: ¹⁴₇N)",
+          "text": "कोशिकाद्रव्य एक तरल पदार्थ है जिसमें कोशिकांग होते हैं।",
           "x": 0.5,
           "y": 0.92,
           "align": "center",
@@ -2307,38 +693,59 @@
       ]
     },
     {
-      "conceptId": "chem9_04_t9",
-      "diagramType": "isotopes",
+      "conceptId": "bio9_05_t11",
+      "diagramType": "endoplasmic_reticulum",
       "bgTint": "teal",
       "shapes": [
         {
-          "type": "circle",
-          "id": "iso_1",
-          "x": 0.22,
-          "y": 0.38,
-          "r": 0.07,
-          "color": "blue"
-        },
-        {
-          "type": "circle",
-          "id": "iso_2",
-          "x": 0.5,
-          "y": 0.38,
-          "r": 0.095,
+          "type": "box",
+          "id": "bio9_05_t11_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
           "color": "teal"
         },
         {
           "type": "circle",
-          "id": "iso_3",
-          "x": 0.78,
-          "y": 0.38,
-          "r": 0.12,
-          "color": "coral"
+          "id": "bio9_05_t11_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "teal",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_05_t11_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "green",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t11_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "green",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t11_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "pink"
         },
         {
           "type": "formula",
-          "id": "f1",
-          "text": "समस्थानिक: समान Z, भिन्न A (¹₁H, ²₁H, ³₁H)  |  समभारिक: समान A",
+          "id": "bio9_05_t11_f1",
+          "text": "अंतर्द्रव्यी जालिका (ER)",
           "color": "teal",
           "size": "small"
         }
@@ -2346,7 +753,2077 @@
       "arrows": [],
       "labels": [
         {
-          "text": "Cl औसत द्रव्यमान = 35.5 u (3:1) • U, Co, I के उपयोग",
+          "text": "ER झिल्ली युक्त नलिकाओं और शीट का तंत्र है।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_05_t12",
+      "diagramType": "golgi_apparatus",
+      "bgTint": "amber",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_05_t12_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "amber"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t12_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "amber",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_05_t12_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "coral",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t12_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "coral",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t12_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "red"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_05_t12_f1",
+          "text": "गॉल्जी उपकरण",
+          "color": "amber",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "गॉल्जी उपकरण झिल्ली युक्त चपटी पुटिकाओं का तंत्र है।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_05_t13",
+      "diagramType": "lysosome",
+      "bgTint": "green",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_05_t13_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "green"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t13_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "green",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_05_t13_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "pink",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t13_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "pink",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t13_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "blue"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_05_t13_f1",
+          "text": "लाइसोसोम",
+          "color": "green",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "लाइसोसोम कोशिका का अपशिष्ट निपटाने वाला तंत्र है।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_05_t14",
+      "diagramType": "mitochondria",
+      "bgTint": "coral",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_05_t14_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "coral"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t14_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "coral",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_05_t14_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "red",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t14_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "red",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t14_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "purple"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_05_t14_f1",
+          "text": "माइटोकॉन्ड्रिया",
+          "color": "coral",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "माइटोकॉन्ड्रिया को कोशिका का बिजलीघर कहते हैं।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_05_t15",
+      "diagramType": "plastids",
+      "bgTint": "pink",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_05_t15_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "pink"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t15_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "pink",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_05_t15_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "blue",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t15_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "blue",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t15_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "teal"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_05_t15_f1",
+          "text": "प्लैस्टिड",
+          "color": "pink",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "प्लैस्टिड केवल पादप कोशिकाओं में होते हैं।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_05_t16",
+      "diagramType": "vacuoles",
+      "bgTint": "red",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_05_t16_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "red"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t16_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "red",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_05_t16_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "purple",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t16_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "purple",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t16_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "amber"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_05_t16_f1",
+          "text": "रसधानी",
+          "color": "red",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "रसधानियाँ ठोस या तरल पदार्थों की संग्राहक थैलियाँ हैं।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_05_t17",
+      "diagramType": "cell_division",
+      "bgTint": "blue",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_05_t17_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "blue"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t17_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "blue",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_05_t17_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "teal",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t17_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "teal",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_05_t17_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "green"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_05_t17_f1",
+          "text": "कोशिका विभाजन",
+          "color": "blue",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "कोशिका विभाजन के दो प्रकार: सूत्री और अर्धसूत्री।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_06_t1",
+      "diagramType": "tissue_overview",
+      "bgTint": "purple",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_06_t1_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "purple"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t1_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "purple",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_06_t1_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "amber",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t1_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "amber",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t1_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "coral"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_06_t1_f1",
+          "text": "ऊतक क्या है?",
+          "color": "purple",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "ऊतक = एक जैसी आकृति और एक साथ कार्य करने वाली कोशिकाओं का समूह।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_06_t2",
+      "diagramType": "plant_vs_animal_tissue",
+      "bgTint": "teal",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_06_t2_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "teal"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t2_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "teal",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_06_t2_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "green",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t2_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "green",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t2_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "pink"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_06_t2_f1",
+          "text": "पौधों और जंतुओं के ऊतकों में अंतर",
+          "color": "teal",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "पौधे स्थिर होते हैं, इसलिए सहारा देने वाले ऊतक अधिक होते हैं।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_06_t3",
+      "diagramType": "meristematic_tissue",
+      "bgTint": "amber",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_06_t3_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "amber"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t3_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "amber",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_06_t3_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "coral",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t3_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "coral",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t3_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "red"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_06_t3_f1",
+          "text": "विभज्योतक",
+          "color": "amber",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "विभज्योतक विभाजित होने वाला ऊतक है।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_06_t4",
+      "diagramType": "permanent_tissue",
+      "bgTint": "green",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_06_t4_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "green"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t4_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "green",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_06_t4_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "pink",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t4_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "pink",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t4_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "blue"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_06_t4_f1",
+          "text": "स्थायी ऊतक और विभेदीकरण",
+          "color": "green",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "स्थायी ऊतक की कोशिकाएँ विभाजन की क्षमता खो देती हैं।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_06_t5",
+      "diagramType": "parenchyma",
+      "bgTint": "coral",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_06_t5_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "coral"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t5_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "coral",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_06_t5_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "red",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t5_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "red",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t5_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "purple"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_06_t5_f1",
+          "text": "पैरेन्काइमा",
+          "color": "coral",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "पैरेन्काइमा सबसे अधिक पाया जाने वाला सरल स्थायी ऊतक है।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_06_t6",
+      "diagramType": "collenchyma_sclerenchyma",
+      "bgTint": "pink",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_06_t6_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "pink"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t6_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "pink",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_06_t6_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "blue",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t6_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "blue",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t6_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "teal"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_06_t6_f1",
+          "text": "कॉलेन्काइमा और स्क्लेरेन्काइमा",
+          "color": "pink",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "कॉलेन्काइमा लचीलापन देता है। इसकी कोशिकाएँ जीवित हैं।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_06_t7",
+      "diagramType": "epidermis_stomata",
+      "bgTint": "red",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_06_t7_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "red"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t7_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "red",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_06_t7_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "purple",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t7_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "purple",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t7_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "amber"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_06_t7_f1",
+          "text": "एपिडर्मिस, रंध्र और कॉर्क",
+          "color": "red",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "एपिडर्मिस पौधे की सतह की रक्षा करती है।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_06_t8",
+      "diagramType": "xylem_phloem",
+      "bgTint": "blue",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_06_t8_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "blue"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t8_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "blue",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_06_t8_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "teal",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t8_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "teal",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t8_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "green"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_06_t8_f1",
+          "text": "जटिल स्थायी ऊतक: जाइलम और फ़्लोएम",
+          "color": "blue",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "जटिल ऊतक एक से अधिक प्रकार की कोशिकाओं से बनते हैं।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_06_t9",
+      "diagramType": "epithelial_tissue",
+      "bgTint": "purple",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_06_t9_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "purple"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t9_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "purple",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_06_t9_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "amber",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t9_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "amber",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t9_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "coral"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_06_t9_f1",
+          "text": "एपीथीलियमी ऊतक",
+          "color": "purple",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "एपीथीलियमी कोशिकाएँ सटी होती हैं और अनवरत परत बनाती हैं।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_06_t10",
+      "diagramType": "connective_tissue",
+      "bgTint": "teal",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_06_t10_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "teal"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t10_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "teal",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_06_t10_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "green",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t10_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "green",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t10_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "pink"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_06_t10_f1",
+          "text": "संयोजी ऊतक",
+          "color": "teal",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "संयोजी ऊतक की कोशिकाएँ आधात्री में धँसी होती हैं।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_06_t11",
+      "diagramType": "muscular_tissue",
+      "bgTint": "amber",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_06_t11_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "amber"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t11_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "amber",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_06_t11_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "coral",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t11_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "coral",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t11_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "red"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_06_t11_f1",
+          "text": "पेशीय ऊतक",
+          "color": "amber",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "पेशीय ऊतक संकुचन-प्रसार से गति कराता है।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_06_t12",
+      "diagramType": "nervous_tissue",
+      "bgTint": "green",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_06_t12_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "green"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t12_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "green",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_06_t12_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "pink",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t12_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "pink",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_06_t12_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "blue"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_06_t12_f1",
+          "text": "तंत्रिका ऊतक",
+          "color": "green",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "तंत्रिका ऊतक की इकाई न्यूरॉन है।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_12_t1",
+      "diagramType": "food_production",
+      "bgTint": "coral",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_12_t1_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "coral"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t1_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "coral",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_12_t1_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "red",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t1_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "red",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t1_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "purple"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_12_t1_f1",
+          "text": "भोजन की ज़रूरत और उत्पादन",
+          "color": "coral",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "सभी जीवों को भोजन की आवश्यकता होती है।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_12_t2",
+      "diagramType": "kharif_rabi",
+      "bgTint": "pink",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_12_t2_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "pink"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t2_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "pink",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_12_t2_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "blue",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t2_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "blue",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t2_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "teal"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_12_t2_f1",
+          "text": "खरीफ और रबी फसलें",
+          "color": "pink",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "खरीफ़ फसलें वर्षा ऋतु में उगाते हैं (जून से अक्टूबर)।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_12_t3",
+      "diagramType": "crop_variety",
+      "bgTint": "red",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_12_t3_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "red"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t3_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "red",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_12_t3_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "purple",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t3_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "purple",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t3_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "amber"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_12_t3_f1",
+          "text": "फसल की किस्मों में सुधार",
+          "color": "red",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "संकरण में अलग गुणों वाले पौधों का आपस में संकरण कराते हैं।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_12_t4",
+      "diagramType": "nutrient_management",
+      "bgTint": "blue",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_12_t4_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "blue"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t4_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "blue",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_12_t4_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "teal",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t4_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "teal",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t4_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "green"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_12_t4_f1",
+          "text": "पोषक प्रबंधन: वृहत् और सूक्ष्म पोषक",
+          "color": "blue",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "पौधों को पोषक हवा, पानी और मिट्टी से मिलते हैं।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_12_t5",
+      "diagramType": "manure_fertilizer",
+      "bgTint": "purple",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_12_t5_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "purple"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t5_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "purple",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_12_t5_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "amber",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t5_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "amber",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t5_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "coral"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_12_t5_f1",
+          "text": "खाद और उर्वरक",
+          "color": "purple",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "खाद में कार्बनिक पदार्थ अधिक होते हैं और वह मिट्टी की संरचना सुधारती है।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_12_t6",
+      "diagramType": "irrigation",
+      "bgTint": "teal",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_12_t6_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "teal"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t6_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "teal",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_12_t6_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "green",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t6_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "green",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t6_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "pink"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_12_t6_f1",
+          "text": "सिंचाई",
+          "color": "teal",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "अधिकांश भारतीय खेती वर्षा पर आधारित है।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_12_t7",
+      "diagramType": "cropping_patterns",
+      "bgTint": "amber",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_12_t7_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "amber"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t7_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "amber",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_12_t7_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "coral",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t7_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "coral",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t7_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "red"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_12_t7_f1",
+          "text": "फसल पैटर्न: मिश्रित, अंतरा और फसल चक्र",
+          "color": "amber",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "मिश्रित फसल: दो या अधिक फसलें एक खेत में एक साथ।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_12_t8",
+      "diagramType": "crop_protection_storage",
+      "bgTint": "green",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_12_t8_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "green"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t8_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "green",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_12_t8_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "pink",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t8_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "pink",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t8_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "blue"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_12_t8_f1",
+          "text": "फसल सुरक्षा प्रबंधन और अनाज का भंडारण",
+          "color": "green",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "खरपतवार: अनावश्यक पौधे, जो फसल से स्पर्धा करते हैं।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_12_t9",
+      "diagramType": "cattle_farming",
+      "bgTint": "coral",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_12_t9_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "coral"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t9_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "coral",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_12_t9_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "red",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t9_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "red",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t9_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "purple"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_12_t9_f1",
+          "text": "पशुपालन और पशु कृषि",
+          "color": "coral",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "पशुधन के प्रबंधन को पशुपालन कहते हैं।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_12_t10",
+      "diagramType": "poultry_farming",
+      "bgTint": "pink",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_12_t10_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "pink"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t10_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "pink",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_12_t10_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "blue",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t10_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "blue",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t10_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "teal"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_12_t10_f1",
+          "text": "कुक्कुट पालन (मुर्गी पालन)",
+          "color": "pink",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "कुक्कुट पालन अंडे और मांस के उत्पादन के लिए किया जाता है।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_12_t11",
+      "diagramType": "fish_production",
+      "bgTint": "red",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_12_t11_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "red"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t11_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "red",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_12_t11_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "purple",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t11_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "purple",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t11_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "amber"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_12_t11_f1",
+          "text": "मत्स्य उत्पादन",
+          "color": "red",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "मछली प्रोटीन का समृद्ध स्रोत है।",
+          "x": 0.5,
+          "y": 0.92,
+          "align": "center",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "conceptId": "bio9_12_t12",
+      "diagramType": "bee_keeping",
+      "bgTint": "blue",
+      "shapes": [
+        {
+          "type": "box",
+          "id": "bio9_12_t12_b1",
+          "x": 0.12,
+          "y": 0.22,
+          "w": 0.24,
+          "h": 0.28,
+          "color": "blue"
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t12_c1",
+          "x": 0.24,
+          "y": 0.36,
+          "r": 0.06,
+          "color": "blue",
+          "animated": true
+        },
+        {
+          "type": "arrow",
+          "id": "bio9_12_t12_a1",
+          "x1": 0.38,
+          "y1": 0.36,
+          "x2": 0.56,
+          "y2": 0.36,
+          "color": "teal",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t12_c2",
+          "x": 0.7,
+          "y": 0.32,
+          "r": 0.055,
+          "color": "teal",
+          "animated": true
+        },
+        {
+          "type": "circle",
+          "id": "bio9_12_t12_c3",
+          "x": 0.82,
+          "y": 0.42,
+          "r": 0.055,
+          "color": "green"
+        },
+        {
+          "type": "formula",
+          "id": "bio9_12_t12_f1",
+          "text": "मधुमक्खी पालन",
+          "color": "blue",
+          "size": "small"
+        }
+      ],
+      "arrows": [],
+      "labels": [
+        {
+          "text": "मधुमक्खी पालन से शहद और मोम प्राप्त होते हैं।",
           "x": 0.5,
           "y": 0.92,
           "align": "center",
